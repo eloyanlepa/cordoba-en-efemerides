@@ -4316,12 +4316,24 @@
   {
     "fecha": "12-17",
     "anio": 1857,
-    "texto": "17 de diciembre de 1857, es nombrado alcalde de Córdoba el que hasta ese momento había sido Presidente de la Diputación Provincial D. Ignacio Méndez de Vigo y Valdés de Miranda.",
-    "fuente": "",
+    "texto": "17 de diciembre de 1857, D. Ignacio Méndez de Vigo y Valdés de Miranda pasa a ser gobernador civil de la provincia de Córdoba, en sustitución de Juan Francisco Gil y Baus. Ocupó el cargo apenas dos meses: en febrero de 1858 fue nombrado presidente de la Diputación Provincial de Zaragoza.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Ignacio_M%C3%A9ndez_de_Vigo",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "12-17",
+    "anio": 1994,
+    "texto": "17 de diciembre de 1994, el Ayuntamiento de Córdoba recibe por fax la comunicación oficial de la UNESCO que declara Patrimonio de la Humanidad el centro histórico de la ciudad. Amplía así el reconocimiento que la Mezquita-Catedral tenía desde 1984 a un gran conjunto que incluye la Judería, el Alcázar de los Reyes Cristianos, el Puente Romano y la Torre de la Calahorra.",
+    "fuente": "https://es.wikipedia.org/wiki/Centro_hist%C3%B3rico_de_C%C3%B3rdoba",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Arte y cultura"
     ]
   },
   {
