@@ -4316,8 +4316,8 @@
   {
     "fecha": "12-17",
     "anio": 1857,
-    "texto": "17 de diciembre de 1857, es nombrado alcalde de Córdoba el que hasta ese momento había sido Presidente de la Diputación Provincial D. Ignacio Méndez de Vigo y Valdés de Miranda.",
-    "fuente": "",
+    "texto": "17 de diciembre de 1857, D. Ignacio Méndez de Vigo y Valdés de Miranda pasa a ser gobernador civil de la provincia de Córdoba, en sustitución de Juan Francisco Gil y Baus. Ocupó el cargo apenas dos meses: en febrero de 1858 fue nombrado presidente de la Diputación Provincial de Zaragoza.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Ignacio_M%C3%A9ndez_de_Vigo",
     "origen": "hoja",
     "verificada": true,
     "temas": [
@@ -4325,14 +4325,26 @@
     ]
   },
   {
+    "fecha": "12-17",
+    "anio": 1994,
+    "texto": "17 de diciembre de 1994, el Ayuntamiento de Córdoba recibe por fax la comunicación oficial de la UNESCO que declara Patrimonio de la Humanidad el centro histórico de la ciudad. Amplía así el reconocimiento que la Mezquita-Catedral tenía desde 1984 a un gran conjunto que incluye la Judería, el Alcázar de los Reyes Cristianos, el Puente Romano y la Torre de la Calahorra.",
+    "fuente": "https://es.wikipedia.org/wiki/Centro_hist%C3%B3rico_de_C%C3%B3rdoba",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Arte y cultura"
+    ]
+  },
+  {
     "fecha": "12-18",
     "anio": 1996,
-    "texto": "18 de diciembre de 1996, son asesinadas en Córdoba las policías locales D.ª María de los Ángeles García y D.ª María de la Soledad Muñoz que perseguían a los atracadores de una sucursal bancaria en el centro de Córdoba. Córdoba fue la primera capital en crear el cuerpo femenino de policías locales de España.",
-    "fuente": "",
+    "texto": "18 de diciembre de 1996, las policías locales María de los Ángeles García y María de la Soledad Muñoz son asesinadas a tiros por la banda de Claudio Lavazza cuando perseguían a los atracadores de la oficina principal del Banco de Santander. Un monolito las recuerda en los Llanos del Pretorio. Córdoba había incorporado mujeres a su Policía Local en 1970.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Mar%C3%ADa_de_los_%C3%81ngeles_Garc%C3%ADa",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Economía y vida cotidiana"
+      "Sucesos"
     ]
   },
   {
