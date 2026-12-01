@@ -3578,7 +3578,7 @@
     "texto": "18 de octubre de 1731, la ciudad concede 2 torres en la calle Osario a los ermitaños para que se trasladen allí desde la hospedería que tenían en la ermita de Ntra. Señora de las Montañas situada en la calle Montero.",
     "fuente": "",
     "origen": "hoja",
-    "verificada": true,
+    "verificada": false,
     "temas": [
       "Religión",
       "Monumentos y urbanismo"
@@ -4386,8 +4386,8 @@
   {
     "fecha": "12-21",
     "anio": 1734,
-    "texto": "21 de diciembre de 1734, es bendecida la nueva iglesia de la ermita de Ntra. Sra. de las Montañas en la calle Montero o ermita de S. Martín. La misma fue desamortizada en 1836 siendo en la actualidad una carpintería.",
-    "fuente": "",
+    "texto": "21 de diciembre de 1734, es bendecida la nueva iglesia de la ermita de Nuestra Señora de las Montañas, en la calle Montero del barrio de San Lorenzo. El edificio había sido antes hospital de San Martín y hospedería de los ermitaños de la Albaida. Desamortizada en 1836, desde los años 50 del siglo XX es una carpintería.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Ermita_de_Nuestra_Se%C3%B1ora_de_las_Monta%C3%B1as",
     "origen": "hoja",
     "verificada": true,
     "temas": [
