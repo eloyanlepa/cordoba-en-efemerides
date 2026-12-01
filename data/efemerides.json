@@ -272,6 +272,18 @@
   },
   {
     "fecha": "01-24",
+    "anio": 1626,
+    "texto": "24 de enero de 1626, el Guadalquivir alcanza en Córdoba su máxima crecida, por encima de la marca de la gran riada de 1554 en el Humilladero de la Fuensanta. El agua cubrió el Campo de la Verdad y la erosión dejó al descubierto restos de construcciones antiguas, que estudió el erudito Pedro Díaz de Rivas en uno de los primeros trabajos arqueológicos de la ciudad.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Inundaci%C3%B3n_de_1626",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Sucesos",
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "01-24",
     "anio": 1946,
     "texto": "24 de enero de 1946, nace en Córdoba D. Rafael Orozco Flores, insigne pianista fallecido en 1996 en Roma. En su honor el Conservatorio Superior de la ciudad lleva su nombre.",
     "fuente": "",
@@ -3578,7 +3590,7 @@
     "texto": "18 de octubre de 1731, la ciudad concede 2 torres en la calle Osario a los ermitaños para que se trasladen allí desde la hospedería que tenían en la ermita de Ntra. Señora de las Montañas situada en la calle Montero.",
     "fuente": "",
     "origen": "hoja",
-    "verificada": true,
+    "verificada": false,
     "temas": [
       "Religión",
       "Monumentos y urbanismo"
@@ -4140,8 +4152,8 @@
   {
     "fecha": "12-04",
     "anio": 1869,
-    "texto": "4 de diciembre de 1869, se anuncia oficialmente la venta de los muladares existentes entre la Puerta del Rincón y la de Osario, realizándose la alineación de la calle para la creación de una gran plaza en el campo de la Merced, actual plaza de Colón.",
-    "fuente": "",
+    "texto": "4 de diciembre de 1869, se anuncia oficialmente la venta de los muladares (vertederos) que había entre la Puerta del Rincón y la de Osario, y se alinea la calle para crear una gran plaza en el campo de la Merced. En 1892, por el IV Centenario del Descubrimiento, tomó el nombre de plaza de Colón, que se había alojado en el convento de la Merced.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Plaza_de_Col%C3%B3n",
     "origen": "hoja",
     "verificada": true,
     "temas": [
@@ -4386,8 +4398,8 @@
   {
     "fecha": "12-21",
     "anio": 1734,
-    "texto": "21 de diciembre de 1734, es bendecida la nueva iglesia de la ermita de Ntra. Sra. de las Montañas en la calle Montero o ermita de S. Martín. La misma fue desamortizada en 1836 siendo en la actualidad una carpintería.",
-    "fuente": "",
+    "texto": "21 de diciembre de 1734, es bendecida la nueva iglesia de las Ermitas, en el Desierto de Nuestra Señora de Belén. Fue obra del hermano mayor Francisco de Jesús, que quiso reunir a los ermitaños en torno a una iglesia común, y junto a su altar mayor reposan sus restos desde 1776. En la ciudad, la comunidad tenía su hospedería en la ermita de las Montañas, en la calle Montero.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1734",
     "origen": "hoja",
     "verificada": true,
     "temas": [
@@ -4398,20 +4410,19 @@
   {
     "fecha": "12-22",
     "anio": 1853,
-    "texto": "22 de diciembre de 1853, fallece en el número 3 de la calle S. Eulogio el diputado a Cortes por la provincia de Córdoba, D. José López Pedrajas.",
-    "fuente": "",
+    "texto": "22 de diciembre de 1853, fallece en el número 3 de la calle San Eulogio José María López de Pedrajas. Político del reinado de Isabel II, fue diputado a Cortes por Córdoba en siete legislaturas entre 1834 y 1843, senador en 1837 y alcalde de la ciudad en 1839.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Jos%C3%A9_L%C3%B3pez_de_Pedrajas",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Política y gobierno",
-      "Monumentos y urbanismo"
+      "Política y gobierno"
     ]
   },
   {
     "fecha": "12-23",
     "anio": 1626,
-    "texto": "23 de diciembre de 1626, Felipe IV nombra un superintendente especial para los trabajos que pretendían hacer navegable el río Guadalquivir hasta Córdoba, proyecto que provenía desde la época de Felipe II.",
-    "fuente": "",
+    "texto": "23 de diciembre de 1626, una real cédula de Felipe IV nombra al corregidor de Córdoba, Gaspar Bonifaz, superintendente de las obras para hacer navegable el Guadalquivir entre Córdoba y Sevilla, con ingenieros traídos de Flandes. El proyecto venía de tiempos de Felipe II, y los ensayos de 1628 no tuvieron continuidad.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Navegabilidad_del_Guadalquivir",
     "origen": "hoja",
     "verificada": true,
     "temas": [
