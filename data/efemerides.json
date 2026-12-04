@@ -2128,9 +2128,9 @@
   {
     "fecha": "06-29",
     "anio": 1236,
-    "texto": "29 de junio de 1236, las tropas de Fernando III de Castilla entran en Córdoba, que pasa a formar parte del Reino de Castilla tras más de cinco siglos de dominio andalusí.",
-    "fuente": "https://es.wikipedia.org/wiki/Fernando_III_de_Castilla",
-    "verificada": false,
+    "texto": "29 de junio de 1236, Córdoba capitula ante Fernando III, rey de Castilla y León, tras seis meses de asedio, y pasa a formar parte de su reino después de más de cinco siglos de dominio andalusí. Al día siguiente, el rey hizo su entrada solemne en la ciudad.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Conquista_de_C%C3%B3rdoba",
+    "verificada": true,
     "temas": [
       "Política y gobierno",
       "Guerras y conflictos"
@@ -4433,36 +4433,74 @@
   {
     "fecha": "12-24",
     "anio": 1235,
-    "texto": "En la noche del 24 de diciembre de 1235, Álvaro Colodro y Benito de Baños, disfrazados de mozárabes, saltan la muralla de la Axerquía de Córdoba por la actual puerta del Colodro, comenzando así la reconquista de Córdoba.",
-    "fuente": "",
+    "texto": "En la noche del 24 de diciembre de 1235, Álvaro Colodro y Benito de Baños, almogávares vestidos a la usanza musulmana, escalan la muralla de la Axerquía junto a la actual puerta del Colodro e inician la reconquista de Córdoba. La fecha es discutida: otras fuentes dan el 23 de diciembre de 1235 o la noche del 23 al 24 de enero de 1236.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Conquista_de_C%C3%B3rdoba",
     "origen": "hoja",
-    "verificada": true,
+    "verificada": false,
     "temas": [
-      "Monumentos y urbanismo",
+      "Guerras y conflictos",
       "Al-Ándalus"
     ]
   },
   {
     "fecha": "12-25",
     "anio": 1699,
-    "texto": "25 de diciembre de 1699, fallece el prelado Fr. José de la Rocha, artífice del templo de la Trinidad en Córdoba donde se encuentra enterrado. El convento se había fundado en 1241 y tras la desamortización pasó a ser un cuartel.",
-    "fuente": "",
+    "texto": "25 de diciembre de 1699, fallece fray José de la Rocha, trinitario cercano al Beato Posadas, que impulsó la reconstrucción de la iglesia de la Trinidad, donde está enterrado. Las obras acabaron en 1705, con una portada de 1703 que trajo a Córdoba la columna salomónica. El convento, fundado por Fernando III en 1241, fue cuartel tras la desamortización.",
+    "fuente": "https://www.santafaz-cordoba.es/sede/",
     "origen": "hoja",
     "verificada": true,
     "temas": [
+      "Religión",
+      "Monumentos y urbanismo"
+    ],
+    "extra": "Fuentes: Hermandad de la Santa Faz (fecha de su muerte) y Cordobapedia."
+  },
+  {
+    "fecha": "12-26",
+    "anio": 1778,
+    "texto": "26 de diciembre de 1778, fallece en el convento de los Capuchinos de Córdoba Pedro de Cevallos, primer virrey del Río de la Plata. Enfermo, había interrumpido aquí su viaje de regreso a la corte. Aunque pidió ser enterrado en Almendralejo, reposa en la capilla de Villaviciosa de la Mezquita-Catedral.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Pedro_de_Ceballos_Cortes_y_Calder%C3%B3n",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Política y gobierno",
       "Religión"
     ]
   },
   {
     "fecha": "12-26",
     "anio": 1861,
-    "texto": "26 de diciembre de 1861, se inaugura la fábrica de plomo del pozo ancho en el polígono de Chinales, junto al Zumbacón, por el empresario Duncan Shaw, artífice también del cementerio evangelista que se encontraba junto a la fábrica.",
-    "fuente": "",
+    "texto": "26 de diciembre de 1861, se inaugura la fábrica de plomo de Pozo Ancho, en el actual polígono de Chinales, junto al Zumbacón. La impulsó el empresario británico Duncan Shaw, vicecónsul de Inglaterra, que levantó a su lado un cementerio protestante para sus trabajadores. La fábrica funcionó hasta 1909 y fue derribada en 1959.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Pozo_Ancho",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Economía y vida cotidiana",
       "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "12-26",
+    "anio": 1870,
+    "texto": "26 de diciembre de 1870, Rafael Molina «Lagartijo» organiza un festival taurino para recaudar fondos para las obras de la ermita del Pretorio, de la que era devoto, y lidia y estoquea él solo cuatro toros de Rafael José Barbero. La ermita se reinauguraría en 1872.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Ermita_del_Pretorio",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Toros",
+      "Religión"
+    ]
+  },
+  {
+    "fecha": "12-26",
+    "anio": 1888,
+    "texto": "26 de diciembre de 1888, en una novillada en la plaza de los Tejares un toro hiere de muerte al banderillero cordobés Manuel Martínez «Manene», que fallecería dos días después con 28 años. También resultaron heridos El Melo y un picador, y Guerrita saltó desde el tendido para ayudar. Fue la tarde más trágica de aquel coso.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Manuel_Mart%C3%ADnez_%22Manene%22",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Toros",
+      "Sucesos"
     ]
   },
   {
