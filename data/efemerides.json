@@ -4506,14 +4506,14 @@
   {
     "fecha": "12-27",
     "anio": 1872,
-    "texto": "27 de diciembre de 1872, en el paseo del Gran Capitán tiene lugar una manifestación antiesclavista. Desde 1870 se había promulgado una ley para que los nuevos nacidos no fueran esclavos. Aunque no sería hasta 1886 cuando se completaría con un decreto de liberación definitiva.",
+    "texto": "27 de diciembre de 1872, se celebra en el paseo del Gran Capitán una manifestación antiesclavista. En las colonias españolas aún había esclavos: la Ley Moret de 1870 solo había declarado libres a los hijos de esclavas, y la abolición no llegó a Puerto Rico hasta 1873 ni a Cuba, de forma definitiva, hasta 1886.",
     "fuente": "",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Monumentos y urbanismo",
       "Política y gobierno"
-    ]
+    ],
+    "extra": "Contexto: Wikipedia («Ley Moret» y «Abolición de la esclavitud en España»). La manifestación no consta en Cordobapedia."
   },
   {
     "fecha": "12-28",
