@@ -4506,14 +4506,51 @@
   {
     "fecha": "12-27",
     "anio": 1872,
-    "texto": "27 de diciembre de 1872, en el paseo del Gran Capitán tiene lugar una manifestación antiesclavista. Desde 1870 se había promulgado una ley para que los nuevos nacidos no fueran esclavos. Aunque no sería hasta 1886 cuando se completaría con un decreto de liberación definitiva.",
+    "texto": "27 de diciembre de 1872, se celebra en el paseo del Gran Capitán una manifestación antiesclavista. En las colonias españolas aún había esclavos: la Ley Moret de 1870 solo había declarado libres a los hijos de esclavas, y la abolición no llegó a Puerto Rico hasta 1873 ni a Cuba, de forma definitiva, hasta 1886.",
     "fuente": "",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Monumentos y urbanismo",
       "Política y gobierno"
-    ]
+    ],
+    "extra": "Contexto: Wikipedia («Ley Moret» y «Abolición de la esclavitud en España»). La manifestación no consta en Cordobapedia."
+  },
+  {
+    "fecha": "12-27",
+    "anio": 1932,
+    "texto": "27 de diciembre de 1932, un desprendimiento de tierras provoca un accidente ferroviario en la línea de la Sierra, a la altura de El Vacar, en el que mueren cinco personas. Por allí pasaba la línea de Córdoba a Almorchón, abierta en 1873 hacia la cuenca minera de Belmez.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/27_de_diciembre",
+    "extra": "Cordobapedia (27 de diciembre y 1932); la línea, según Wikipedia («El Vacar»).",
+    "temas": [
+      "Sucesos"
+    ],
+    "origen": "wikipedia",
+    "verificada": true
+  },
+  {
+    "fecha": "12-27",
+    "anio": 1944,
+    "texto": "27 de diciembre de 1944, una gran nevada cubre la ciudad de Córdoba. Casi un siglo antes, el 30 de diciembre de 1853, había caído sobre la ciudad la mayor nevada que se recordaba, con 28 horas seguidas de nieve.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1944",
+    "extra": "Cordobapedia (27 de diciembre y 1944); la nevada de 1853, según la efeméride del 30 de diciembre.",
+    "temas": [
+      "Economía y vida cotidiana"
+    ],
+    "origen": "wikipedia",
+    "verificada": true
+  },
+  {
+    "fecha": "12-27",
+    "anio": 1975,
+    "texto": "27 de diciembre de 1975, muere en México el arquitecto y político socialista Francisco Azorín Izquierdo. Nacido en Monforte de Moyuela (Teruel) en 1885, llegó a Córdoba en 1912, fue concejal, diputado en las Cortes Constituyentes de 1931 y firmante del Manifiesto Andalucista de Córdoba. Proyectó la Casa del Pueblo y se exilió en 1939.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Francisco_Azor%C3%ADn_Izquierdo",
+    "extra": "Cordobapedia (Francisco Azorín Izquierdo).",
+    "temas": [
+      "Política y gobierno",
+      "Monumentos y urbanismo"
+    ],
+    "origen": "wikipedia",
+    "verificada": true
   },
   {
     "fecha": "12-28",
