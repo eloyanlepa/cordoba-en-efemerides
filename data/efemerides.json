@@ -4505,6 +4505,18 @@
   },
   {
     "fecha": "12-27",
+    "anio": 1512,
+    "texto": "27 de diciembre de 1512, Diego Fernández de Córdoba y Arellano, alcaide de los Donceles y señor de las villas cordobesas de Espejo y Lucena, recibe el título de I marqués de Comares, concedido en nombre de la reina Juana I por su padre y regente, Fernando el Católico. En 1483 había capturado a Boabdil en la batalla de Lucena junto a su tío, el conde de Cabra.",
+    "fuente": "https://es.wikipedia.org/wiki/Diego_Fern%C3%A1ndez_de_C%C3%B3rdoba,_I_marqu%C3%A9s_de_Comares",
+    "origen": "autor",
+    "verificada": false,
+    "extra": "Año, cargos y señoríos según Wikipedia («Casa de Comares» y su biografía). El día 27 de diciembre no consta en esas fuentes ni en Cordobapedia: pendiente de confirmar.",
+    "temas": [
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "12-27",
     "anio": 1872,
     "texto": "27 de diciembre de 1872, se celebra en el paseo del Gran Capitán una manifestación antiesclavista. En las colonias españolas aún había esclavos: la Ley Moret de 1870 solo había declarado libres a los hijos de esclavas, y la abolición no llegó a Puerto Rico hasta 1873 ni a Cuba, de forma definitiva, hasta 1886.",
     "fuente": "",
@@ -4555,14 +4567,15 @@
   {
     "fecha": "12-28",
     "anio": 1892,
-    "texto": "28 de diciembre de 1892, dimite como alcalde de Córdoba D. Juan Tejón y Marín. Durante su mandato se proyectó la urbanización de los jardines de Colón, si bien quedó solo en proyecto sí que acometió la realización de calles como 12 de octubre, Avenida de América o Reyes Católicos.",
-    "fuente": "",
+    "texto": "28 de diciembre de 1892, dimite como alcalde de Córdoba D. Juan Tejón y Marín, que cesaría a mediados de enero de 1893. En su mandato, iniciado en abril de 1891, se celebró el IV Centenario del Descubrimiento de América, que dio nombre a la plaza de Colón, y la ciudad sufrió la inundación del 10 de marzo de 1892, en la que su actuación le valió la Cruz de Beneficencia.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Juan_Tej%C3%B3n_y_Mar%C3%ADn",
     "origen": "hoja",
-    "verificada": true,
+    "verificada": false,
     "temas": [
       "Política y gobierno",
       "Monumentos y urbanismo"
-    ]
+    ],
+    "extra": "Cordobapedia (Juan Tejón y Marín; 1893) sitúa su cese el 16 o 17 de enero de 1893; el día 28 de diciembre de la dimisión está pendiente de confirmar."
   },
   {
     "fecha": "12-29",
