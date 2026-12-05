@@ -4679,9 +4679,22 @@
   },
   {
     "fecha": "12-30",
+    "anio": 1597,
+    "texto": "30 de diciembre de 1597, el cabildo de la Catedral de Córdoba celebra una junta para impulsar la terminación del coro y el crucero, en obras desde 1523. Los trabajos finales recayeron en el arquitecto cordobés Juan de Ochoa, maestro mayor de la diócesis, que cubrió el crucero con una bóveda oval sobre pechinas; la obra quedó terminada en 1607.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Crucero_de_la_Mezquita-Catedral",
+    "origen": "autor",
+    "verificada": false,
+    "extra": "Obras, Juan de Ochoa y fechas de 1523 y 1607 según Cordobapedia (Crucero de la Mezquita-Catedral; Juan de Ochoa). La junta del 30 de diciembre de 1597 no consta en esas fuentes: pendiente de confirmar.",
+    "temas": [
+      "Monumentos y urbanismo",
+      "Religión"
+    ]
+  },
+  {
+    "fecha": "12-30",
     "anio": 1853,
-    "texto": "30 de diciembre de 1853, cae sobre Córdoba la mayor nevada que se recordaba: 28 horas seguidas sin parar de nevar. La ciudad amaneció completamente blanca y en patios y plazas la nieve llegó a los segundos pisos. Varios caminos quedaron cortados y en las alamedas públicas se partieron muchísimos árboles.",
-    "fuente": "",
+    "texto": "30 de diciembre de 1853, cae sobre Córdoba la mayor nevada que se recordaba, con 28 horas seguidas de nieve. La ciudad amaneció completamente blanca y en patios y plazas la nieve llegó a los segundos pisos. Varios caminos quedaron cortados y en las alamedas públicas se partieron muchísimos árboles.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1853",
     "extra": "Fuente: Diario de Córdoba, 1 de enero de 1854.",
     "origen": "autor",
     "verificada": true,
@@ -4692,12 +4705,26 @@
   {
     "fecha": "12-30",
     "anio": 1854,
-    "texto": "30 de diciembre de 1854, se constituye una comisión en Córdoba para elaborar un proyecto que abordara el problema de la eliminación de los arbitrios de consumos y puertas que iban a ser eliminados, quedando libre el acceso a las ciudades.",
+    "texto": "30 de diciembre de 1854, se constituye en Córdoba una comisión para preparar la sustitución de los arbitrios de consumos y puertas, que iban a suprimirse y dejar libre la entrada a las ciudades. Eran impuestos muy criticados, porque gravaban productos de primera necesidad como alimentos, bebidas, combustibles y sal.",
     "fuente": "",
     "origen": "hoja",
-    "verificada": true,
+    "verificada": false,
     "temas": [
       "Economía y vida cotidiana"
+    ],
+    "extra": "No consta en Cordobapedia (30 de diciembre; 1854): pendiente de confirmar. Contexto del impuesto: Wikipedia («Impuesto de consumos»)."
+  },
+  {
+    "fecha": "12-30",
+    "anio": 1944,
+    "texto": "30 de diciembre de 1944, se inaugura la Prisión Provincial de Córdoba, conocida como prisión de Fátima, con la presencia del director general de Prisiones. Planificada durante la Segunda República, su primera piedra se puso en 1934 y la Guerra Civil la dejó inconclusa, aunque ya funcionó entonces. Cerró en el año 2000, al trasladarse a un nuevo centro.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Prisi%C3%B3n_de_F%C3%A1tima",
+    "extra": "Cordobapedia (Prisión de Fátima; 30 de diciembre; 1944).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Política y gobierno",
+      "Monumentos y urbanismo"
     ]
   },
   {
