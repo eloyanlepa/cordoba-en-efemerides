@@ -4603,6 +4603,18 @@
   },
   {
     "fecha": "12-29",
+    "anio": 1503,
+    "texto": "29 de diciembre de 1503, el Gran Capitán, Gonzalo Fernández de Córdoba, entra en el campamento abandonado por los franceses tras cruzar por sorpresa el río Garellano, cerca de Gaeta (Italia), y los persigue en su retirada. La capitulación de Gaeta el 1 de enero de 1504 puso fin a la guerra y dejó el reino de Nápoles en manos españolas.",
+    "fuente": "https://es.wikipedia.org/wiki/Batalla_del_Garellano_(1503)",
+    "extra": "Wikipedia («Batalla del Garellano (1503)»): 28 y 29 de diciembre de 1503.",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Guerras y conflictos"
+    ]
+  },
+  {
+    "fecha": "12-29",
     "anio": 1504,
     "texto": "29 de diciembre de 1504, se concede que las campanas de la Cepa de la Catedral doblen a la muerte de los descendientes, hombres o mujeres, de Alfonso Fernández de Montemayor, señor de Montemayor y Alcaudete. El privilegio, hasta entonces solo para varones, recordaba que en 1368 había encabezado la defensa de Córdoba frente a Pedro I y sus aliados granadinos en la batalla del Campo de la Verdad.",
     "fuente": "https://es.wikipedia.org/wiki/Alfonso_Fern%C3%A1ndez_de_Montemayor",
@@ -4613,6 +4625,57 @@
       "Guerras y conflictos"
     ],
     "extra": "Wikipedia («Alfonso Fernández de Montemayor») confirma el privilegio del doble con las campanas de la Cepa y la defensa de Córdoba; habla de cuatro campanas y recoge la norma para hombres y mujeres en 1576 (obispo Fresneda). La concesión de 1504 está pendiente de confirmar."
+  },
+  {
+    "fecha": "12-29",
+    "anio": 1750,
+    "texto": "29 de diciembre de 1750, muere en Córdoba, donde había nacido en 1696, el platero Bernabé García de los Reyes. Formado en el taller de Alonso de Aguilar, intervino en la custodia de Arfe de la Mezquita-Catedral, hizo la custodia procesional de San Bartolomé de Espejo y fue maestro de Damián de Castro.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Bernab%C3%A9_Garc%C3%ADa_de_los_Reyes",
+    "extra": "Cordobapedia (Bernabé García de los Reyes).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
+      "Religión"
+    ]
+  },
+  {
+    "fecha": "12-29",
+    "anio": 1794,
+    "texto": "29 de diciembre de 1794, es llevada a la Catedral la urna de los Santos Mártires de Córdoba, cuyas reliquias habían aparecido en 1575 en la parroquia de San Pedro, para pedir el triunfo del ejército español en la guerra con Francia.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1794",
+    "extra": "Cordobapedia (1794); el hallazgo de 1575, según la efeméride del 21 de noviembre.",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Guerras y conflictos"
+    ]
+  },
+  {
+    "fecha": "12-29",
+    "anio": 1964,
+    "texto": "29 de diciembre de 1964, el Ayuntamiento de Córdoba aprueba en pleno erigir una estatua a Luis de Góngora. Obra en bronce del escultor valenciano Amadeo Ruiz Olmos, se inauguró el 23 de mayo de 1967, aniversario de la muerte del poeta, en la plaza de la Trinidad, frente a la iglesia del mismo nombre.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Monumento_a_Luis_de_G%C3%B3ngora",
+    "extra": "Cordobapedia (29 de diciembre; 1964; Monumento a Luis de Góngora).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "12-29",
+    "anio": 1998,
+    "texto": "29 de diciembre de 1998, muere en Madrid la médica y psicoanalista cordobesa Carolina Zamora Herrador. En 1935 fue la primera mujer de la provincia licenciada en Medicina, número uno de su promoción, y entre 1967 y 1970 presidió la Sociedad Española de Psicoanálisis, de la que fue cofundadora.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Carolina_Zamora_Herrador",
+    "extra": "Cordobapedia (Carolina Zamora Herrador).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación"
+    ]
   },
   {
     "fecha": "12-30",
