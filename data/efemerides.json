@@ -4604,14 +4604,15 @@
   {
     "fecha": "12-29",
     "anio": 1504,
-    "texto": "29 de diciembre de 1504, se concede que la segunda campana de la Catedral, conocida como de Cepa, redoblara a la muerte de los descendientes directos fueran hombres o mujeres de D. Alonso Fernández de Córdoba. Ya se hacía desde 1368 pero solo para los varones por haber defendido Córdoba de las huestes de Pedro I.",
-    "fuente": "",
+    "texto": "29 de diciembre de 1504, se concede que las campanas de la Cepa de la Catedral doblen a la muerte de los descendientes, hombres o mujeres, de Alfonso Fernández de Montemayor, señor de Montemayor y Alcaudete. El privilegio, hasta entonces solo para varones, recordaba que en 1368 había encabezado la defensa de Córdoba frente a Pedro I y sus aliados granadinos en la batalla del Campo de la Verdad.",
+    "fuente": "https://es.wikipedia.org/wiki/Alfonso_Fern%C3%A1ndez_de_Montemayor",
     "origen": "hoja",
-    "verificada": true,
+    "verificada": false,
     "temas": [
-      "Monumentos y urbanismo",
-      "Ciencia, salud y educación"
-    ]
+      "Religión",
+      "Guerras y conflictos"
+    ],
+    "extra": "Wikipedia («Alfonso Fernández de Montemayor») confirma el privilegio del doble con las campanas de la Cepa y la defensa de Córdoba; habla de cuatro campanas y recoge la norma para hombres y mujeres en 1576 (obispo Fresneda). La concesión de 1504 está pendiente de confirmar."
   },
   {
     "fecha": "12-30",
