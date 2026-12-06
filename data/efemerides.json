@@ -1116,6 +1116,19 @@
   },
   {
     "fecha": "04-03",
+    "anio": 1856,
+    "texto": "3 de abril de 1856, nace en Córdoba Adolfo Castiñeyra Boloix, considerado el principal arquitecto modernista de la ciudad y su provincia. Fue arquitecto del Ayuntamiento, la Diputación y el Obispado, y es autor de la fachada del antiguo Gobierno Civil, hoy IES Maimónides (1906), y de la casa de Teófilo Álvarez Cid en el Gran Capitán, actual Colegio de Arquitectos.",
+    "fuente": "https://es.wikipedia.org/wiki/Adolfo_Casti%C3%B1eyra",
+    "extra": "Wikipedia («Adolfo Castiñeyra») y Cordobapedia (Adolfo Castiñeyra Boloix). Wikipedia fecha su muerte el 14 de junio de 1920 y Cordobapedia el 1 de junio.",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "04-03",
     "anio": 1910,
     "texto": "3 de abril de 1910, nace D. Antonio Cruz Conde, alcalde de Córdoba entre 1951-1962 y gran impulsor de las reformas turísticas, de infraestructuras y de zonas verdes en Córdoba.",
     "fuente": "",
@@ -4729,14 +4742,64 @@
   },
   {
     "fecha": "12-31",
-    "anio": 1487,
-    "texto": "31 de diciembre de 1487, por escritura pública se vende, por parte de los mudéjares, la mezquita que existía en la casa palacio de los Duques de Almodóvar también conocida como palacio de los marqueses de la Puebla, actualmente se trata del IES Maimónides.",
-    "fuente": "",
-    "origen": "hoja",
+    "anio": 1831,
+    "texto": "31 de diciembre de 1831, nace en Montoro el político conservador Santos de Isasa y Valseca. Diputado por Montoro y senador, fue ministro de Fomento con Cánovas del Castillo entre 1890 y 1891, presidente del Tribunal Supremo y gobernador del Banco de España. Murió en Madrid en 1907.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Santos_Isasa_Valseca",
+    "extra": "Cordobapedia (Santos Isasa Valseca).",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
-      "Monumentos y urbanismo",
-      "Al-Ándalus"
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "12-31",
+    "anio": 1853,
+    "texto": "31 de diciembre de 1853, se inaugura en el café Puccini de la calle del Cabildo Viejo, hoy Ambrosio de Morales, el Casino Cordobés, germen del Círculo de la Amistad. Lo impulsaron miembros del Liceo Artístico y Literario como Feliciano Ramírez de Arellano, Fausto García de Tena y José Miguel Henares. En enero de 1854 adoptó el nombre de Círculo de la Amistad y el 31 de mayo abrió su nueva sede.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Real_C%C3%ADrculo_de_la_Amistad,_Liceo_Art%C3%ADstico_y_Literario_de_C%C3%B3rdoba",
+    "extra": "Cordobapedia (Real Círculo de la Amistad, apartado «El Casino Cordobés»), que cita las actas de la sociedad; el nombre de Círculo de la Amistad aparece en el acta del 17 de enero de 1854.",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
+      "Economía y vida cotidiana"
+    ]
+  },
+  {
+    "fecha": "12-31",
+    "anio": 1878,
+    "texto": "31 de diciembre de 1878, nace en Córdoba José Cruz-Conde Fustegueras, militar y alcalde de la ciudad entre 1924 y 1926. En sus veinte meses de mandato remodeló la plaza de las Tendillas y abrió la calle que hoy lleva su apellido. Después fue gobernador civil de Sevilla. Murió en Madrid el día en que cumplía 61 años, el 31 de diciembre de 1939.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Jos%C3%A9_Cruz-Conde_Fustegueras",
+    "extra": "Cordobapedia (José Cruz-Conde Fustegueras; 31 de diciembre).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Política y gobierno",
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "12-31",
+    "anio": 1899,
+    "texto": "31 de diciembre de 1899, se inaugura en la calle Encarnación el Consultorio y Casa de Socorro de la Cruz Roja. Ese mismo año, la Cruz Roja de Córdoba había atendido ya a 3.545 soldados repatriados tras la pérdida de las colonias de ultramar.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1899",
+    "extra": "Cordobapedia (1899; Cruz Roja Española, que cita el Diario de Córdoba del 17 de febrero de 1899).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "12-31",
+    "anio": 1941,
+    "texto": "31 de diciembre de 1941, muere en el campo nazi de Gusen, anexo a Mauthausen, Pedro Navas Caballero, de Doña Mencía, con 31 años. Combatiente republicano, cruzó a Francia en 1939 y, apresado por los alemanes, fue deportado a Mauthausen en abril de 1941 junto a otros 467 republicanos españoles.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Pedro_Navas_Caballero",
+    "extra": "Cordobapedia (Pedro Navas Caballero).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Guerras y conflictos"
     ]
   }
 ]
