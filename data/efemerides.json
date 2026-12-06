@@ -1,14 +1,77 @@
 [
   {
     "fecha": "01-01",
+    "anio": 1784,
+    "texto": "1 de enero de 1784, el Guadalquivir se desborda a su paso por Córdoba e inunda los barrios bajos de la ciudad. Córdoba había sufrido ya grandes riadas, como las de 1554 y 1626.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1784",
+    "extra": "Cordobapedia (1784); las riadas de 1554 y 1626, según la efeméride del 24 de enero de 1626.",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Sucesos"
+    ]
+  },
+  {
+    "fecha": "01-01",
+    "anio": 1816,
+    "texto": "1 de enero de 1816, nace en Baena el historiador, crítico literario y arqueólogo José Amador de los Ríos, que estudió en Córdoba. Catedrático de Literatura en la Universidad Central, donde tuvo como alumnos a Castelar, Clarín o Menéndez Pelayo, escribió unos estudios sobre los judíos de España (1848) y una «Historia crítica de la literatura española».",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Amador_de_los_R%C3%ADos",
+    "extra": "Cordobapedia (Amador de los Ríos).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
+      "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-01",
+    "anio": 1878,
+    "texto": "1 de enero de 1878, nace en Montilla el escultor Manuel Garnelo y Alda, hermano de José Garnelo. Alumno de Aniceto Marinas y becado dos años en la Academia de España en Roma, dejó obras repartidas entre Italia y España. Pasó sus últimos años en Loja, donde murió en 1941.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Manuel_Garnelo_y_Alda",
+    "extra": "Cordobapedia (Manuel Garnelo y Alda).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "01-01",
+    "anio": 1885,
+    "texto": "1 de enero de 1885, nace en la calle Osario el rejoneador Antonio Cañero Baena. Militar y profesor de equitación, renovó el toreo a caballo en los años veinte y treinta con formas de la equitación campera y el traje corto. Cedió terrenos para viviendas sociales sobre los que se levantó parte del barrio que lleva su apellido. Murió en 1952.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Antonio_Ca%C3%B1ero_Baena",
+    "extra": "Cordobapedia (Antonio Cañero Baena).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Toros"
+    ]
+  },
+  {
+    "fecha": "01-01",
+    "anio": 1901,
+    "texto": "1 de enero de 1901, se coloca la primera piedra del Hospital Militar de San Fernando, en la Fuensantilla, sobre un solar de 17.500 metros cuadrados cedido por el Ayuntamiento. Hasta entonces los militares enfermos se atendían en el Hospital de Agudos o en locales provisionales. Se inauguró oficialmente el 16 de julio de 1928.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Hospital_Militar_de_San_Fernando",
+    "extra": "Cordobapedia (Hospital Militar de San Fernando).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación",
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-01",
     "anio": 1919,
-    "texto": "1 de enero de 1919, se firma en el Círculo de la Amistad el conocido como manifiesto andalucista de Córdoba o Asamblea de Córdoba, en el que se pide una democracia autónoma. Entre otros fue firmado por Blas Infante.",
-    "fuente": "",
+    "texto": "1 de enero de 1919, el Directorio Andaluz de Córdoba aprueba el Manifiesto Andalucista de Córdoba, que pedía constituir Andalucía en democracia autónoma. Se firmó en el Círculo de la Amistad, donde lo recuerda una placa. Entre los firmantes estaban Blas Infante y, por el Centro Regionalista de Córdoba, Eloy Vaquero y Francisco Azorín. Lo refrendó una asamblea autonomista el 25 de marzo.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Manifiesto_Andalucista_de_C%C3%B3rdoba",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Economía y vida cotidiana"
-    ]
+      "Política y gobierno"
+    ],
+    "extra": "Cordobapedia (1 de enero; 1919; texto del Manifiesto Andalucista de Córdoba)."
   },
   {
     "fecha": "01-02",
@@ -18,6 +81,19 @@
     "origen": "hoja",
     "verificada": true,
     "temas": [
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-02",
+    "anio": 1920,
+    "texto": "2 de enero de 1920, sale a la calle el diario La Voz, fundado por el industrial Manuel Roses Pastor, con ediciones de mañana y noche. Pronto fue uno de los periódicos de más difusión de Córdoba y en 1921 fue su redactor jefe Manuel Chaves Nogales. Incautado el 18 de julio de 1936, la Falange lo transformó después en el diario Azul.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/La_Voz",
+    "extra": "Cordobapedia (La Voz).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
       "Política y gobierno"
     ]
   },
