@@ -75,13 +75,39 @@
   },
   {
     "fecha": "01-02",
-    "anio": 1878,
-    "texto": "2 de enero de 1878, son aprobados los planos del futuro cuartel de caballería que se iba a levantar en la Ronda del Marrubial, conocido como cuartel de Lepanto y cuya primera piedra fue colocada un año antes por el rey Alfonso XII.",
-    "fuente": "",
-    "origen": "hoja",
+    "anio": 1875,
+    "texto": "2 de enero de 1875, comienza su mandato como alcalde de Córdoba Tomás Conde y Luque, el primero de la Restauración. Abogado y gran propietario conservador, ocupó el cargo en dos etapas hasta 1877 y presidió la Diputación. Murió en 1888 atropellado por un tren en el paso de las Margaritas, y la antigua calle de las Pavas lleva hoy su nombre.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Tom%C3%A1s_Conde_y_Luque",
+    "extra": "Cordobapedia (Tomás Conde y Luque; 1875).",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-02",
+    "anio": 1878,
+    "texto": "2 de enero de 1878, se aprueban los planos del cuartel de caballería del Marrubial, cuya primera piedra había colocado el rey Alfonso XII el 3 de abril de 1877. Financiado por la Diputación sobre terrenos cedidos por el Ayuntamiento, se terminó en 1883. Conocido como cuartel de Alfonso XII, del Marrubial o de Lepanto, hoy alberga equipamientos públicos.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Cuartel_de_Lepanto",
+    "origen": "hoja",
+    "verificada": false,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Política y gobierno"
+    ],
+    "extra": "Primera piedra, financiación, fin de obras y nombres según Cordobapedia (Cuartel de Lepanto). La aprobación de los planos el 2 de enero de 1878 no consta: pendiente de confirmar."
+  },
+  {
+    "fecha": "01-02",
+    "anio": 1880,
+    "texto": "2 de enero de 1880, nace en la calle Adarve el torero Rafael González Madrid, «Machaquito». Se crió junto al Matadero y con «Lagartijo Chico» formó la Cuadrilla de Niños Cordobeses. En 1913 dio la alternativa a Juan Belmonte en Madrid y días después se cortó la coleta. Retirado, fue labrador, concejal y diputado provincial.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Rafael_Gonz%C3%A1lez_Madrid_%22Machaquito%22",
+    "extra": "Cordobapedia (Rafael González Madrid «Machaquito»; 2 de enero; 1880).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Toros"
     ]
   },
   {
@@ -3754,6 +3780,19 @@
     "temas": [
       "Religión",
       "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "10-24",
+    "anio": 1935,
+    "texto": "24 de octubre de 1935, se inaugura oficialmente en la antigua Huerta de San Pablo el Hogar y Clínica de San Rafael, de la Orden de San Juan de Dios, que había regresado a Córdoba en 1934. Dedicado a niños con poliomielitis y otras enfermedades que causaban discapacidades físicas, es el origen del actual hospital San Juan de Dios, en la avenida del Brillante.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Hospital_San_Juan_de_Dios_de_C%C3%B3rdoba",
+    "extra": "Cordobapedia (Hospital San Juan de Dios de Córdoba; 1935).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación",
+      "Religión"
     ]
   },
   {
