@@ -2,13 +2,14 @@
   {
     "fecha": "01-01",
     "anio": 1919,
-    "texto": "1 de enero de 1919, se firma en el Círculo de la Amistad el conocido como manifiesto andalucista de Córdoba o Asamblea de Córdoba, en el que se pide una democracia autónoma. Entre otros fue firmado por Blas Infante.",
-    "fuente": "",
+    "texto": "1 de enero de 1919, el Directorio Andaluz de Córdoba aprueba el Manifiesto Andalucista de Córdoba, que pedía constituir Andalucía en democracia autónoma. Se firmó en el Círculo de la Amistad, donde lo recuerda una placa. Entre los firmantes estaban Blas Infante y, por el Centro Regionalista de Córdoba, Eloy Vaquero y Francisco Azorín. Lo refrendó una asamblea autonomista el 25 de marzo.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Manifiesto_Andalucista_de_C%C3%B3rdoba",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Economía y vida cotidiana"
-    ]
+      "Política y gobierno"
+    ],
+    "extra": "Cordobapedia (1 de enero; 1919; texto del Manifiesto Andalucista de Córdoba)."
   },
   {
     "fecha": "01-02",
