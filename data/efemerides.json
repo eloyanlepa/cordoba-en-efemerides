@@ -175,14 +175,26 @@
   },
   {
     "fecha": "01-04",
+    "anio": 1915,
+    "texto": "4 de enero de 1915, se abre la suscripción popular para costear el monumento al Gran Capitán, ante el IV centenario de su muerte, que se cumplía el 2 de diciembre de ese año. En febrero el alcalde firmó con Mateo Inurria la obra por 100.000 pesetas, pero la suscripción nunca alcanzó esa cifra y la cimentación, iniciada en marzo, quedó parada. La estatua no se inauguró hasta 1923.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Monumento_al_Gran_Capit%C3%A1n",
+    "extra": "Cordobapedia: «Monumento al Gran Capitán» y páginas «4 de enero» y «1915».",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "01-04",
     "anio": 1995,
-    "texto": "4 de enero de 1995, fallece en Madrid el artista cordobés D. Rafael Botí Gaitán, profesor de violín que había aprendido a dibujar con Julio Romero de Torres. En su honor existe una plaza con su nombre en el barrio de S. Andrés.",
-    "fuente": "",
+    "texto": "4 de enero de 1995, muere en Madrid el pintor y músico cordobés Rafael Botí Gaitán. Nacido en la calle Almonas en 1900, aprendió dibujo con Julio Romero de Torres y fue viola de la Orquesta Filarmónica de Madrid. Pensionado por la Diputación, amplió estudios de pintura en París. En 1979 fue nombrado Hijo Predilecto de Córdoba y tiene una plaza en el barrio de San Andrés.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Rafael_Bot%C3%AD_Gait%C3%A1n",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Arte y cultura",
-      "Monumentos y urbanismo"
+      "Arte y cultura"
     ]
   },
   {
