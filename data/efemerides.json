@@ -125,15 +125,28 @@
   },
   {
     "fecha": "01-03",
+    "anio": 1855,
+    "texto": "3 de enero de 1855, el alcalde Roque Aguado propone desmontar y guardar las hojas de madera de las puertas de la muralla, tras los daños sufridos en el postigo de la puerta del Sol. Dos días antes se había suprimido el cobro de derechos en las puertas, su única función ya. En las décadas siguientes se derribaron casi todas; hoy quedan muy pocas, como las de Almodóvar, Sevilla o el Puente.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1855",
+    "extra": "Actas Capitulares del Ayuntamiento de Córdoba (3 de enero de 1855, fols. 4v-5r), según Jesús Padilla González; Cordobapedia (1855; Muralla urbana de Córdoba).",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-03",
     "anio": 1926,
-    "texto": "3 de enero de 1926, toma posesión como alcalde de Córdoba D. Pedro Barbudo Suárez-Varela. Ya había destacado como concejal en la creación de diversas escuelas en la ciudad. En su honor el centro de primaria del Zumbacón lleva su nombre.",
-    "fuente": "",
+    "texto": "3 de enero de 1926, toma posesión como alcalde de Córdoba D. Pedro Barbudo Suárez-Varela, en sustitución de José Cruz Conde, nombrado comisario regio de la Exposición Iberoamericana de Sevilla. Como concejal maurista había destacado por la construcción de escuelas. Fue alcalde hasta el 29 de octubre de ese año, y el colegio Alcalde Pedro Barbudo del Zumbacón lleva su nombre.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Pedro_Barbudo_Su%C3%A1rez-Varela",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Política y gobierno",
       "Ciencia, salud y educación"
-    ]
+    ],
+    "extra": "Cordobapedia (Pedro Barbudo Suárez-Varela; 1926; Barrio del Zumbacón)."
   },
   {
     "fecha": "01-04",
