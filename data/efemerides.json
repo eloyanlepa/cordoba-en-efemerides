@@ -199,14 +199,53 @@
   },
   {
     "fecha": "01-05",
+    "anio": 1869,
+    "texto": "5 de enero de 1869, el Diario de Córdoba publica la carta «A mis convecinos los cordobeses» del empresario británico Duncan Shaw, protestante y vicecónsul de Inglaterra, en defensa de la libertad de cultos proclamada por la revolución de septiembre de 1868. Respondía a un comunicado de «varios suscriptores» que pedían votar solo a candidatos partidarios de la unidad católica.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Manifiesto_Duncan_Shaw",
+    "extra": "Cordobapedia: «Duncan Shaw» y «Manifiesto Duncan Shaw» (carta fechada el 4 de enero de 1869; responde al comunicado del Diario de Córdoba del 31 de diciembre de 1868).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-05",
     "anio": 1925,
-    "texto": "5 de enero de 1925, por primera vez sale en Córdoba la cabalgata de Reyes Magos impulsada por el rector de la iglesia de S. Francisco D. Carlos Romero Berral y por el alcalde D. José Cruz Conde. El recorrido se realizó por el barrio de S. Francisco, llegando hasta el Ayuntamiento.",
-    "fuente": "",
+    "texto": "5 de enero de 1925, a las seis de la tarde sale por primera vez en Córdoba la cabalgata de Reyes Magos, organizada por Carlos Romero Berral, rector de San Francisco, con el apoyo del alcalde José Cruz Conde. Desde la posada del Potro fue a la ermita de la Aurora, donde los Reyes adoraron un belén, y acabó en las escuelas del Ave María, en la calle Armas, con el reparto de juguetes y ropa a 214 niños.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Cabalgata_de_Reyes",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Política y gobierno",
-      "Religión"
+      "Religión",
+      "Economía y vida cotidiana"
+    ],
+    "extra": "Diario de Córdoba, 6 de enero de 1925, p. 2 («Los Reyes Magos en Córdoba»): salió «a las seis de la noche» del día anterior. Las páginas de Cordobapedia «1925» y «Carlos Romero Berral» dan por error el 6 de enero."
+  },
+  {
+    "fecha": "01-05",
+    "anio": 1939,
+    "texto": "5 de enero de 1939, el Ejército Popular de la República inicia la batalla de Valsequillo, o de Peñarroya, rompiendo por sorpresa el frente franquista en el sector de Hinojosa del Duque. En tres días ocupó unos 500 km², su mayor avance territorial en la guerra, pero la lluvia y los refuerzos franquistas lo frenaron y a comienzos de febrero las tropas republicanas se replegaron.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Batalla_de_Valsequillo",
+    "extra": "Cordobapedia «Batalla de Valsequillo» y Wikipedia «Batalla de Valsequillo».",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Guerras y conflictos"
+    ]
+  },
+  {
+    "fecha": "01-05",
+    "anio": 1956,
+    "texto": "5 de enero de 1956, terminan las obras del hotel Córdoba Palace, en los Jardines de la Victoria, iniciadas el 3 de febrero de 1955 con proyecto de los arquitectos Goicoechea, Vega y José Rebollo. Tercer hotel de la cadena Meliá, se inauguró el 23 de febrero y abrió el 1 de marzo con 125 habitaciones. Los cordobeses lo llamaron «el Palas» y después «el Meliá».",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Hotel_Meli%C3%A1",
+    "extra": "Cordobapedia: «Hotel Meliá» y página «5 de enero».",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Economía y vida cotidiana"
     ]
   },
   {
