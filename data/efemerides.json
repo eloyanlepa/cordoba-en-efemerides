@@ -251,9 +251,23 @@
   {
     "fecha": "01-06",
     "anio": 1638,
-    "texto": "6 de enero de 1638, se coloca la primera piedra de la iglesia de Capuchinos que habían llegado a Córdoba en 1629, ocupando la casa del Marqués de Almunia para convertirla en convento. Exclaustrados en 1836 el nuevo dueño derribó el convento para convertirlo en huerto y patio de vecinos.",
-    "fuente": "",
+    "texto": "6 de enero de 1638, el obispo fray Domingo Pimentel asiste a la colocación de la primera piedra de la iglesia del convento del Santo Ángel, de los capuchinos, que habían llegado a Córdoba en 1629 y desde 1633 ocupaban la casa comprada al marqués de Almunia. El convento desapareció en gran parte tras la desamortización de 1836, pero la iglesia sigue en pie y la plaza tomó el nombre de Capuchinos.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Convento_de_Capuchinos",
     "origen": "hoja",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Monumentos y urbanismo"
+    ],
+    "extra": "Cordobapedia: «Convento de Capuchinos» (según Teodomiro Ramírez de Arellano)."
+  },
+  {
+    "fecha": "01-06",
+    "anio": 1925,
+    "texto": "6 de enero de 1925, muere en Roma Santa Rafaela María Porras, nacida en Pedro Abad en 1850 y fundadora con su hermana Dolores, la Madre Pilar, de la congregación de las Esclavas del Sagrado Corazón de Jesús. Su hermana había muerto también un 6 de enero, en 1916 en Valladolid. Rafaela María fue beatificada en 1952 y canonizada el 23 de enero de 1977.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Santa_Rafaela_Mar%C3%ADa_Porras",
+    "extra": "Cordobapedia: «Santa Rafaela María Porras» y «Dolores Porras Ayllón».",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Religión"
