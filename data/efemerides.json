@@ -200,14 +200,15 @@
   {
     "fecha": "01-05",
     "anio": 1925,
-    "texto": "5 de enero de 1925, por primera vez sale en Córdoba la cabalgata de Reyes Magos impulsada por el rector de la iglesia de S. Francisco D. Carlos Romero Berral y por el alcalde D. José Cruz Conde. El recorrido se realizó por el barrio de S. Francisco, llegando hasta el Ayuntamiento.",
-    "fuente": "",
+    "texto": "5 de enero de 1925, a las seis de la tarde sale por primera vez en Córdoba la cabalgata de Reyes Magos, organizada por Carlos Romero Berral, rector de San Francisco, con el apoyo del alcalde José Cruz Conde. Desde la posada del Potro fue a la ermita de la Aurora, donde los Reyes adoraron un belén, y acabó en las escuelas del Ave María, en la calle Armas, con el reparto de juguetes y ropa a 214 niños.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Cabalgata_de_Reyes",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Política y gobierno",
-      "Religión"
-    ]
+      "Religión",
+      "Economía y vida cotidiana"
+    ],
+    "extra": "Diario de Córdoba, 6 de enero de 1925, p. 2 («Los Reyes Magos en Córdoba»): salió «a las seis de la noche» del día anterior. Las páginas de Cordobapedia «1925» y «Carlos Romero Berral» dan por error el 6 de enero."
   },
   {
     "fecha": "01-06",
