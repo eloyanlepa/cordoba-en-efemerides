@@ -276,12 +276,38 @@
   {
     "fecha": "01-07",
     "anio": 891,
-    "texto": "7 de enero de 891, nace en Córdoba Abd al-Rahmán ibn Muhámmad más conocido como Abderramán III, octavo y último emir cordobés y primer califa independiente. Durante su mandato se fundó la ciudad palatina de Medina Azahara.",
-    "fuente": "",
+    "texto": "7 de enero de 891, nace en Córdoba Abderramán III, nieto del emir Abdalá, que lo eligió como sucesor. Emir desde 912, en 929 se proclamó califa y creó el Califato de Córdoba, época de máximo esplendor de al-Ándalus. Fundó la ciudad palatina de Medina Azahara y levantó el alminar de la Mezquita. Murió el 15 de octubre de 961 y le sucedió su hijo Alhakén II.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Abderram%C3%A1n_III",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Al-Ándalus"
+    ],
+    "extra": "Cordobapedia «Abderramán III» y Wikipedia «Abderramán III» (7 de enero de 891, 22 de ramadán del 297 H.; la ficha de Wikipedia da el 8 según Lévi-Provençal)."
+  },
+  {
+    "fecha": "01-07",
+    "anio": 1865,
+    "texto": "7 de enero de 1865, el alcalde-corregidor Ignacio García Lovera firma el edicto para subastar los materiales que aún quedaban del derribo del antiguo convento de los Santos Mártires, adosado a la muralla en la collación de Santiago: mampuesto, sillares de piedra franca, seis columnas y un par de puertas. Parte de los sillares se había usado ya en el muro de contención de la Cruz del Rastro.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Convento_de_los_Santos_M%C3%A1rtires",
+    "extra": "Diario de Córdoba, 10 de enero de 1865, sección oficial: edicto de la Alcaldía corregimiento fechado en Córdoba el 7 de enero de 1865 y firmado por Ignacio García Lovera (subasta el 17 de enero en las Casas Consistoriales). Cordobapedia: «Convento de los Santos Mártires» e «Ignacio García Lovera».",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Religión"
+    ]
+  },
+  {
+    "fecha": "01-07",
+    "anio": 1908,
+    "texto": "7 de enero de 1908, el Ayuntamiento aprueba el ensanche de la entonces plaza de Cánovas del Castillo, hoy de las Tendillas. Las primeras obras abrieron la calle Sánchez Guerra, pero la ampliación se quedó corta porque el Hotel Suizo seguía ocupando buena parte del espacio, y la reforma definitiva tuvo que esperar a su compra y derribo.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Plaza_de_las_Tendillas",
+    "extra": "Cordobapedia: «Plaza de las Tendillas».",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
     ]
   },
   {
