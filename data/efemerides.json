@@ -313,13 +313,54 @@
   {
     "fecha": "01-08",
     "anio": 1468,
-    "texto": "8 de enero de 1468, D. Alonso de Aguilar, hermano mayor de Gonzalo Fernández de Córdoba, organiza diversas revueltas contra el rey Enrique IV apoyando a los rebeldes del infante Alfonso. Este hecho hizo que El Gran Capitán entrara a formar parte del séquito del infante.",
-    "fuente": "",
+    "texto": "8 de enero de 1468, en plena guerra civil castellana, Alonso de Aguilar, hermano mayor del Gran Capitán, encabeza revueltas en Córdoba contra el obispo Pedro de Córdoba y Solier, al que obligó a exiliarse, y quema y saquea el palacio episcopal. Desde 1465 se había alzado contra Enrique IV en apoyo del infante Alfonso, a cuyo séquito entró por su mediación el joven Gonzalo.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Alonso_Fern%C3%A1ndez_de_C%C3%B3rdoba_y_Herrera",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Política y gobierno",
+      "Guerras y conflictos",
+      "Religión"
+    ],
+    "extra": "Cordobapedia: «Alonso Fernández de Córdoba y Herrera», «Obispo Pedro de Córdoba» y página «1468»."
+  },
+  {
+    "fecha": "01-08",
+    "anio": 1635,
+    "texto": "8 de enero de 1635, nace en Palma del Río Luis Manuel Fernández de Portocarrero, nieto del conde de Palma. Cardenal desde 1669 y arzobispo de Toledo, fue virrey de Sicilia y gobernó España durante la agonía de Carlos II, inclinándose por Felipe de Anjou, el futuro Felipe V, como sucesor. Murió en Toledo el 14 de septiembre de 1709.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Luis_Fern%C3%A1ndez_de_Portocarrero",
+    "extra": "Cordobapedia: «Luis Fernández de Portocarrero» y página «8 de enero».",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-08",
+    "anio": 1809,
+    "texto": "8 de enero de 1809, en plena Guerra de la Independencia, aparece el Correo Político y Militar de la Ciudad de Córdoba, periódico bisemanal y órgano de la Junta Superior de Córdoba. Patriótico y antinapoleónico durante 1809, con la entrada de los franceses en 1810 pasó a defender al gobierno de José I, hasta su desaparición en 1812.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Correo_Pol%C3%ADtico_y_Militar_de_C%C3%B3rdoba",
+    "extra": "Cordobapedia: «Correo Político y Militar de Córdoba» y página «1809».",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
       "Guerras y conflictos"
+    ]
+  },
+  {
+    "fecha": "01-08",
+    "anio": 1866,
+    "texto": "8 de enero de 1866, se desploman varias piedras de la muralla junto a la cerrada Puerta de Andújar, sin causar desgracias personales. Al dar la noticia, el Diario de Córdoba lamentaba que «el tiempo por una parte y la piqueta por otra» fueran a «dar al traste con las seculares murallas de esta capital». En 1868 se acordó el derribo de la puerta.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Puerta_de_And%C3%BAjar",
+    "extra": "Diario de Córdoba, 11 de enero de 1866, gacetilla «¡Pobres murallas!» («El lúnes se desplomaron varias piedras de la muralla correspondiente á la cerrada puerta de Andújar»). Cordobapedia: «Puerta de Andújar» (derribo acordado en 1868).",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Sucesos"
     ]
   },
   {
