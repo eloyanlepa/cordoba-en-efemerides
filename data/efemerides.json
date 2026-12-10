@@ -313,14 +313,16 @@
   {
     "fecha": "01-08",
     "anio": 1468,
-    "texto": "8 de enero de 1468, D. Alonso de Aguilar, hermano mayor de Gonzalo Fernández de Córdoba, organiza diversas revueltas contra el rey Enrique IV apoyando a los rebeldes del infante Alfonso. Este hecho hizo que El Gran Capitán entrara a formar parte del séquito del infante.",
-    "fuente": "",
+    "texto": "8 de enero de 1468, en plena guerra civil castellana, Alonso de Aguilar, hermano mayor del Gran Capitán, encabeza revueltas en Córdoba contra el obispo Pedro de Córdoba y Solier, al que obligó a exiliarse, y quema y saquea el palacio episcopal. Desde 1465 se había alzado contra Enrique IV en apoyo del infante Alfonso, a cuyo séquito entró por su mediación el joven Gonzalo.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Alonso_Fern%C3%A1ndez_de_C%C3%B3rdoba_y_Herrera",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Política y gobierno",
-      "Guerras y conflictos"
-    ]
+      "Guerras y conflictos",
+      "Religión"
+    ],
+    "extra": "Cordobapedia: «Alonso Fernández de Córdoba y Herrera», «Obispo Pedro de Córdoba» y página «1468»."
   },
   {
     "fecha": "01-09",
