@@ -377,6 +377,18 @@
   },
   {
     "fecha": "01-09",
+    "anio": 1784,
+    "texto": "9 de enero de 1784, a instancias del diputado del común Blas Manuel de Codes de Tejada se presenta al cabildo un memorial para dividir Córdoba en cuatro cuarteles con alcaldes de barrio y poner azulejos en todas sus calles, manzanas y casas. Aprobado días después, dio lugar a la primera rotulación general de la ciudad, con piezas blancas de letras azules coronadas por una cruz. Aún se conservan algunas.",
+    "fuente": "https://www.catastro.hacienda.gob.es/documentos/publicaciones/ct/ct103y104/CT%20Catastro%20103-104%20ACC.pdf",
+    "extra": "Alejandro Marco Cerro García, «Ordenando Córdoba. Origen y evolución de la rotulación con azulejos de su viario urbano (siglos XVIII y XIX)», CT Catastro n.º 103-104 (2022), pp. 185-193",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-09",
     "anio": 1905,
     "texto": "9 de enero de 1905, se eleva el globo aerostático «Alcotán» en los terrenos donde años después se instalaría la fábrica de la Electromecánica.",
     "fuente": "https://cordobapedia.datta.capital/wiki/1905",
