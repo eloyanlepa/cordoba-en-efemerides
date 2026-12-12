@@ -438,18 +438,6 @@
   },
   {
     "fecha": "01-10",
-    "anio": 1938,
-    "texto": "10 de enero de 1938, nace en Córdoba el médico estomatólogo José María Romeo Moya, presidente del Córdoba CF entre julio de 1978 y noviembre de 1983, una etapa marcada por las dificultades económicas del club, y del Colegio de Dentistas de Córdoba entre 1991 y 2011. Fue Cordobés del Año en 1998.",
-    "fuente": "https://cordobapedia.datta.capital/wiki/Jos%C3%A9_Mar%C3%ADa_Romeo_Moya",
-    "extra": "Cordobapedia, «José María Romeo Moya»",
-    "origen": "wikipedia",
-    "verificada": true,
-    "temas": [
-      "Economía y vida cotidiana"
-    ]
-  },
-  {
-    "fecha": "01-10",
     "anio": 1966,
     "texto": "10 de enero de 1966, se declara un importante incendio en unos almacenes de objetos de plástico en el barrio de Ciudad Jardín.",
     "fuente": "https://cordobapedia.datta.capital/wiki/1966",
@@ -458,18 +446,6 @@
     "verificada": true,
     "temas": [
       "Sucesos"
-    ]
-  },
-  {
-    "fecha": "01-10",
-    "anio": 1977,
-    "texto": "10 de enero de 1977, nace en Córdoba el futbolista Rafael Clavero Prados, defensa que pasó por el Córdoba CF y jugó en Osasuna en la temporada 2005-2006 antes de fichar por el CD Tenerife.",
-    "fuente": "https://cordobapedia.datta.capital/wiki/Rafael_Clavero_Prados",
-    "extra": "Cordobapedia, «Rafael Clavero Prados»",
-    "origen": "wikipedia",
-    "verificada": true,
-    "temas": [
-      "Economía y vida cotidiana"
     ]
   },
   {
@@ -487,15 +463,43 @@
   },
   {
     "fecha": "01-11",
+    "anio": 844,
+    "texto": "11 de enero de 844, nace en Córdoba Abdalá, hijo del emir Mohamed I. Séptimo emir omeya de Córdoba entre 888 y 912, tuvo que hacer frente a numerosas rebeliones, como la de Ibn Hafsún, y nombró sucesor a su nieto, el futuro califa Abderramán III.",
+    "fuente": "https://es.wikipedia.org/wiki/Abdal%C3%A1_I_de_C%C3%B3rdoba",
+    "extra": "Wikipedia, «Abdalá I de Córdoba» (fecha según Vallvé Bermejo, 2003); Cordobapedia, «Abdalá»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Al-Ándalus",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-11",
+    "anio": 915,
+    "texto": "11 de enero de 915, nace en Córdoba Alhakén II, hijo de Abderramán III y segundo califa omeya de Córdoba entre 961 y 976. Gran bibliófilo, reunió una famosa biblioteca y llevó a cabo la ampliación más rica de la Mezquita, con el mihrab decorado con mosaicos de maestros bizantinos.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Alhak%C3%A9n_II",
+    "extra": "Cordobapedia, «Alhakén II»; Wikipedia, «Alhakén II». Pendiente: la fecha de nacimiento no es segura; Wikipedia da el 11 de enero en la ficha, el 13 en la introducción y el 20 según Vallvé Bermejo (2003); Cordobapedia solo indica el año 915",
+    "origen": "wikipedia",
+    "verificada": false,
+    "temas": [
+      "Al-Ándalus",
+      "Arte y cultura",
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-11",
     "anio": 1872,
-    "texto": "11 de enero de 1872, se reinaugura la ermita del Pretorio. Originalmente se trataba de una capilla del XVIII adosada a las tapias del convento de La Merced que con la llegada del tren fueron derribadas y quedó en ruinas hasta su reinauguración. En 2002 fue desplazada unos 50 metros hasta su actual ubicación",
-    "fuente": "",
+    "texto": "11 de enero de 1872, el obispo Juan Alfonso de Alburquerque bendice, en presencia del alcalde Agustín Fuentes Horcas, la reconstruida ermita del Pretorio. La capillita del siglo XVIII, adosada a las tapias del convento de la Merced, había quedado en ruinas con la llegada del ferrocarril; su reconstrucción se pagó en parte con un festival taurino de Lagartijo. En 2002 fue trasladada unos 50 metros.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Ermita_del_Pretorio",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Religión",
-      "Economía y vida cotidiana"
-    ]
+      "Monumentos y urbanismo"
+    ],
+    "extra": "Cordobapedia, «Ermita del Pretorio» y «11 de enero»"
   },
   {
     "fecha": "01-12",
