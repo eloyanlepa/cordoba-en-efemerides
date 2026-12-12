@@ -464,14 +464,15 @@
   {
     "fecha": "01-11",
     "anio": 1872,
-    "texto": "11 de enero de 1872, se reinaugura la ermita del Pretorio. Originalmente se trataba de una capilla del XVIII adosada a las tapias del convento de La Merced que con la llegada del tren fueron derribadas y quedó en ruinas hasta su reinauguración. En 2002 fue desplazada unos 50 metros hasta su actual ubicación",
-    "fuente": "",
+    "texto": "11 de enero de 1872, el obispo Juan Alfonso de Alburquerque bendice, en presencia del alcalde Agustín Fuentes Horcas, la reconstruida ermita del Pretorio. La capillita del siglo XVIII, adosada a las tapias del convento de la Merced, había quedado en ruinas con la llegada del ferrocarril; su reconstrucción se pagó en parte con un festival taurino de Lagartijo. En 2002 fue trasladada unos 50 metros.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Ermita_del_Pretorio",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Religión",
-      "Economía y vida cotidiana"
-    ]
+      "Monumentos y urbanismo"
+    ],
+    "extra": "Cordobapedia, «Ermita del Pretorio» y «11 de enero»"
   },
   {
     "fecha": "01-12",
