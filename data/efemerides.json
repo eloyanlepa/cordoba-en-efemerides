@@ -389,14 +389,100 @@
   },
   {
     "fecha": "01-10",
+    "anio": 1550,
+    "texto": "10 de enero de 1550, el maestro Juan de Ávila asiste al cabildo municipal de Córdoba para tratar la fundación de un colegio, uno de los proyectos educativos que impulsó en la ciudad.",
+    "fuente": "https://revistas.uloyola.es/ATG/article/download/4721/3565/6806",
+    "extra": "Pendiente: citado en «San Juan de Ávila y la llegada de los jesuitas a Córdoba», Archivo Teológico Granadino 85 (2022), con referencia al Archivo Municipal de Córdoba; no se ha podido leer el texto",
+    "origen": "autor",
+    "verificada": false,
+    "temas": [
+      "Ciencia, salud y educación",
+      "Religión"
+    ]
+  },
+  {
+    "fecha": "01-10",
+    "anio": 1570,
+    "texto": "10 de enero de 1570, el cardenal Espinosa, presidente del Consejo Real e inquisidor general, entra solemnemente en Córdoba por la Puerta Nueva, semanas antes de que llegue Felipe II para celebrar las Cortes convocadas en la ciudad.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Felipe_II",
+    "extra": "Pendiente: atribuido a Ramírez de Arellano, Paseos por Córdoba, t. I; no se ha podido leer el pasaje. Llegada del rey el 22 de febrero según Cordobapedia, «Felipe II»",
+    "origen": "autor",
+    "verificada": false,
+    "temas": [
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-10",
+    "anio": 1861,
+    "texto": "10 de enero de 1861, el alcalde propone al Ayuntamiento cambiar los nombres de algunas calles, que no se ajustaban a «nuestra actual civilización», por otros que recordasen hechos notables o personas distinguidas. Meses después se propusieron nombres como Góngora, Cardenal Salazar, Leopoldo de Austria o Domingo Muñoz.",
+    "fuente": "https://storage.e.jimdo.com/file/d6518769-ef1c-4faa-8ec9-6327bfd1b649/LE-RAC-038-09%20El%20callejero%20cordob%C3%A9s%201%20Miradas....pdf",
+    "extra": "Francisco Román Morales, «Memoria en azulejos de antiguos topónimos», en El callejero cordobés (Real Academia de Córdoba), pp. 252-253",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-10",
     "anio": 1893,
-    "texto": "10 de enero de 1893, en un café de Gran Capitán se reúnen 18 hombres para fundar la primera Agrupación Socialista de Córdoba, presidida por D. Ramón Nochetto y Priamo. Se trataría de la 3ª agrupación fundada en Andalucía y en su fundación fue decisivo el tipógrafo madrileño Francisco Alarcón.",
-    "fuente": "",
+    "texto": "10 de enero de 1893, se funda la Agrupación Socialista de Córdoba. Sus primeras figuras fueron el agrimensor e impresor Ramón Nochetto Priamo, antiguo militante del Partido Federal, y el impresor Francisco Alarcón Vega, llegado a la ciudad en 1885. Nació con escasos apoyos y tuvo que refundarse en 1910.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Partido_Socialista_Obrero_Espa%C3%B1ol",
     "origen": "hoja",
     "verificada": true,
     "temas": [
-      "Política y gobierno",
-      "Guerras y conflictos"
+      "Política y gobierno"
+    ],
+    "extra": "Cordobapedia, «Partido Socialista Obrero Español» y «10 de enero»"
+  },
+  {
+    "fecha": "01-10",
+    "anio": 1938,
+    "texto": "10 de enero de 1938, nace en Córdoba el médico estomatólogo José María Romeo Moya, presidente del Córdoba CF entre julio de 1978 y noviembre de 1983, una etapa marcada por las dificultades económicas del club, y del Colegio de Dentistas de Córdoba entre 1991 y 2011. Fue Cordobés del Año en 1998.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Jos%C3%A9_Mar%C3%ADa_Romeo_Moya",
+    "extra": "Cordobapedia, «José María Romeo Moya»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Economía y vida cotidiana"
+    ]
+  },
+  {
+    "fecha": "01-10",
+    "anio": 1966,
+    "texto": "10 de enero de 1966, se declara un importante incendio en unos almacenes de objetos de plástico en el barrio de Ciudad Jardín.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1966",
+    "extra": "Cordobapedia, «1966» y «10 de enero»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Sucesos"
+    ]
+  },
+  {
+    "fecha": "01-10",
+    "anio": 1977,
+    "texto": "10 de enero de 1977, nace en Córdoba el futbolista Rafael Clavero Prados, defensa que pasó por el Córdoba CF y jugó en Osasuna en la temporada 2005-2006 antes de fichar por el CD Tenerife.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Rafael_Clavero_Prados",
+    "extra": "Cordobapedia, «Rafael Clavero Prados»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Economía y vida cotidiana"
+    ]
+  },
+  {
+    "fecha": "01-10",
+    "anio": 2010,
+    "texto": "10 de enero de 2010, Córdoba vive su mayor nevada en 39 años. Entre las dos y las seis de la tarde la nieve cubre la ciudad, con unos 3 cm en buena parte de ella y más de 5 en las zonas altas, y obliga a suspender el partido entre el Córdoba CF y el Rayo Vallecano, el único partido profesional aplazado por nieve en la ciudad.",
+    "fuente": "https://cordopolis.eldiario.es/cordoba-hoy/10-enero-2010-nevada-historica-cordoba_1_7091863.html",
+    "extra": "Cordópolis, «10 de enero de 2010, nevada histórica en Córdoba»; Cordobapedia, «10 de enero» y «Nevadas en Córdoba»",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Sucesos",
+      "Economía y vida cotidiana"
     ]
   },
   {
