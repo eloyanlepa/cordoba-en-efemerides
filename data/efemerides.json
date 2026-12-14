@@ -504,13 +504,39 @@
   {
     "fecha": "01-12",
     "anio": 1589,
-    "texto": "12 de enero de 1589, es bendecida la Iglesia del Salvador y Sto. Domingo de Silos, conocida como de la Compañía. No obstante, el 21 de septiembre de 1589 se derrumbaría su torre por una tormenta.",
-    "fuente": "",
+    "texto": "12 de enero de 1589, el obispo Francisco Pacheco de Córdoba bendice la iglesia del colegio jesuita de Santa Catalina, conocida como la Compañía y hoy del Salvador y Santo Domingo de Silos. Sus obras habían comenzado en 1564. Nueve meses después, el 21 de septiembre, una tormenta derribó su torre de campanas y el reloj.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Iglesia_del_Salvador_y_Santo_Domingo_de_Silos",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Sucesos",
       "Religión"
+    ],
+    "extra": "Cordobapedia, «Iglesia del Salvador y Santo Domingo de Silos» y «Francisco Pacheco de Córdoba»"
+  },
+  {
+    "fecha": "01-12",
+    "anio": 1936,
+    "texto": "12 de enero de 1936, José María Gil Robles, líder de la CEDA, celebra un mitin en el Gran Teatro que continúa en el Teatro Duque de Rivas y el Cine Góngora, en plena campaña de las elecciones generales del 16 de febrero.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1936",
+    "extra": "Cordobapedia, «1936» y «12 de enero»; Wikipedia, «José María Gil-Robles» y «Elecciones generales de España de 1936»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-12",
+    "anio": 1957,
+    "texto": "12 de enero de 1957, el Consejo de Ministros decide sacar a concurso las obras de defensa y encauzamiento del Guadalquivir a su paso por Córdoba, para proteger de las riadas a las barriadas cercanas. Presupuestadas en más de 53 millones de pesetas, se hicieron entre 1957 y 1966 y encajonaron el río entre diques y muros de hormigón.",
+    "fuente": "https://www.cordobahoy.es/articulo/la-ciudad/tal-dia-como-hoy/20200112114831072230.html",
+    "extra": "Córdoba Hoy, «Tal día como hoy de 1957 se dieron los primeros pasos para 'amaestrar' el río Guadalquivir» (12/01/2020); BOE n.º 39, 8 de febrero de 1957 (anuncio del concurso, presupuesto 53.369.705,79 pesetas)",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Economía y vida cotidiana"
     ]
   },
   {
@@ -535,6 +561,18 @@
     "temas": [
       "Arte y cultura",
       "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-15",
+    "anio": 1865,
+    "texto": "15 de enero de 1865, el Diario de Córdoba anuncia que, por acuerdo del Ayuntamiento, van a comenzar las obras para ampliar el paseo de la Victoria y construir los jardines en el haza de la Agricultura, inaugurados en 1811 y reformados en esos años por el arquitecto municipal Rafael de Luque Lubián.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Jardines_de_la_Agricultura",
+    "extra": "Diario de Córdoba, n.º 4339, 15 de enero de 1865, p. 3 (gacetilla «Paseo»); Cordobapedia, «Jardines de la Agricultura» y «Ermita del Pretorio»",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
     ]
   },
   {
