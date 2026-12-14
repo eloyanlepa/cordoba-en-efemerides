@@ -504,14 +504,15 @@
   {
     "fecha": "01-12",
     "anio": 1589,
-    "texto": "12 de enero de 1589, es bendecida la Iglesia del Salvador y Sto. Domingo de Silos, conocida como de la Compañía. No obstante, el 21 de septiembre de 1589 se derrumbaría su torre por una tormenta.",
-    "fuente": "",
+    "texto": "12 de enero de 1589, el obispo Francisco Pacheco de Córdoba bendice la iglesia del colegio jesuita de Santa Catalina, conocida como la Compañía y hoy del Salvador y Santo Domingo de Silos. Sus obras habían comenzado en 1564. Nueve meses después, el 21 de septiembre, una tormenta derribó su torre de campanas y el reloj.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Iglesia_del_Salvador_y_Santo_Domingo_de_Silos",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Sucesos",
       "Religión"
-    ]
+    ],
+    "extra": "Cordobapedia, «Iglesia del Salvador y Santo Domingo de Silos» y «Francisco Pacheco de Córdoba»"
   },
   {
     "fecha": "01-13",
