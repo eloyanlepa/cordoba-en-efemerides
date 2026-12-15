@@ -591,13 +591,38 @@
   {
     "fecha": "01-14",
     "anio": 1933,
-    "texto": "14 de enero de 1933, inauguración oficial de Radio Córdoba, cuya primera emisión se realizó desde el Conservatorio. Primera emisora de la ciudad gracias a D. Rafael Muñoz Navas y D. José Posadillo, a los que se incorporaría posteriormente D. Federico Algarra Ramírez. En la actualidad forma parte de la Cadena Ser.",
-    "fuente": "",
-    "origen": "hoja",
+    "texto": "14 de enero de 1933, se inaugura oficialmente Radio Córdoba (EAJ-24), la primera emisora de la ciudad, con un acto en el Conservatorio de Música al que asistieron el alcalde Francisco de la Cruz Ceballos y el presidente de la Diputación, Rafael Baquerizo. La impulsaron Rafael Muñoz Navas y José Posadillo, a los que se unió Federico Algarra Ramírez.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Radio_C%C3%B3rdoba",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Arte y cultura",
       "Ciencia, salud y educación"
+    ],
+    "extra": "Cordobapedia, «Radio Córdoba» (citando La Voz, 13 y 17 de enero de 1933)"
+  },
+  {
+    "fecha": "01-14",
+    "anio": 2011,
+    "texto": "14 de enero de 2011, se inaugura la variante Oeste de Córdoba con el puente de Abbas Ibn Firnas, sexto puente de la ciudad, obra del ingeniero José Luis Manzanares Japón. Su diseño simula unas alas en homenaje a Abbas Ibn Firnas, que hacia el año 860 se lanzó a volar desde la torre de la Arruzafa.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Puente_de_Abbas_Ibn_Firnas",
+    "extra": "Cordobapedia, «Puente de Abbas Ibn Firnas» y «2011»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-14",
+    "anio": 2018,
+    "texto": "14 de enero de 2018, muere en Córdoba el poeta Pablo García Baena, nacido en 1923 en el barrio de San Andrés. Fundó con Ricardo Molina y Juan Bernier el grupo Cántico y recibió, entre otros, el Premio Príncipe de Asturias de las Letras (1984) y el Reina Sofía de Poesía Iberoamericana (2008).",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Pablo_Garc%C3%ADa_Baena",
+    "extra": "Cordobapedia, «Pablo García Baena»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura"
     ]
   },
   {
