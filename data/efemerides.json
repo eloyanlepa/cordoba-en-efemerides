@@ -542,13 +542,50 @@
   {
     "fecha": "01-13",
     "anio": 1551,
-    "texto": "13 de enero de 1551, se otorga escritura pública ante el escribano Luis Molina para la creación de un hospital en la calle de la Palma por el Duque de Braganza, instituyéndose como patronato, recayendo su dirección en su sobrino y con el tiempo en los duques de Gavia.",
-    "fuente": "",
-    "origen": "hoja",
+    "texto": "13 de enero de 1551, se otorga la escritura de fundación del hospital de Huérfanas y Viudas de San Andrés, en la calle de la Palma, que daba alojamiento gratuito y ayuda económica a mujeres huérfanas y viudas. Su patronato acabó en manos de los condes de Gavia.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Calle_de_la_Palma",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Monumentos y urbanismo",
       "Ciencia, salud y educación"
+    ],
+    "extra": "Cordobapedia, «Calle de la Palma» y «Hospital de San Andrés» (según Ramírez de Arellano, Paseos por Córdoba)"
+  },
+  {
+    "fecha": "01-13",
+    "anio": 1845,
+    "texto": "13 de enero de 1845, nace en Córdoba el poeta Antonio Fernández Grilo, autor de Las Ermitas, su poema más popular. Con veinte años ingresó en la Real Academia de Córdoba y en Madrid llegó a ser el «poeta real» de Alfonso XII. Elegido académico de la Real Academia Española en 1906, murió ese mismo año en Madrid tras sufrir una caída.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Antonio_Fern%C3%A1ndez_Grilo",
+    "extra": "Cordobapedia, «Antonio Fernández Grilo»; Wikipedia",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "01-13",
+    "anio": 1906,
+    "texto": "13 de enero de 1906, el Ayuntamiento aprueba el acerado de la prolongación de la avenida del Gran Capitán.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1906",
+    "extra": "Cordobapedia, «1906»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-13",
+    "anio": 1952,
+    "texto": "13 de enero de 1952, el director general de Bellas Artes inaugura seis nuevas salas del Museo de Bellas Artes de Córdoba.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1952",
+    "extra": "Cordobapedia, «1952»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura"
     ]
   },
   {
