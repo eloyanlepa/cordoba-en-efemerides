@@ -640,14 +640,15 @@
   {
     "fecha": "01-15",
     "anio": 1925,
-    "texto": "15 de enero de 1925, visita las obras del pantano del Guadalmellato el rey Alfonso XIII, conociendo los canales, los túneles, el sifón y el embalse. También visitaría las bodegas Cruz Conde, comiendo en el ayuntamiento a cargo del hotel Regina.",
-    "fuente": "",
-    "origen": "hoja",
+    "texto": "15 de enero de 1925, el rey Alfonso XIII visita las obras del pantano del Guadalmellato. Llegó en canoa hasta la presa, abrió por primera vez las compuertas del canal y tomó un lunch en un merendero de estilo neomudéjar que hoy queda bajo las aguas y solo reaparece en épocas de sequía. Después visitó las bodegas Cruz Conde, comió en el Ayuntamiento y fue al Museo de Bellas Artes.",
+    "fuente": "https://cordopolis.eldiario.es/cordoba-hoy/sociedad/merendero-rey-desconocido-morabito-emerge-sequia-pantano-guadalmellato_1_9693529.html",
+    "origen": "autor",
     "verificada": true,
     "temas": [
       "Política y gobierno",
       "Monumentos y urbanismo"
-    ]
+    ],
+    "extra": "Cordópolis, «El merendero del Rey» (citando La Voz); Córdoba Hoy, «Tal día como hoy de 1925»; Cordobapedia, «1925»"
   },
   {
     "fecha": "01-16",
