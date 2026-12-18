@@ -652,14 +652,53 @@
   },
   {
     "fecha": "01-16",
+    "anio": 929,
+    "texto": "16 de enero de 929, el emir Abderramán III se proclama califa y «príncipe de los creyentes», con el sobrenombre de al-Nasir li-din Allah. Nace así el Califato de Córdoba, independiente de abasíes y fatimíes.",
+    "fuente": "https://es.wikipedia.org/wiki/Abderram%C3%A1n_III",
+    "extra": "Wikipedia, «Abderramán III» (viernes 16 de enero de 929, según Valdeón y Fletcher)",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Al-Ándalus",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-16",
     "anio": 1475,
-    "texto": "16 de enero de 1475, D. Pedro Ruiz de Cárdenas, alcalde mayor y 24 de Córdoba, otorga testamento para que en sus casas principales del barrio de S. Lorenzo se creara el convento de Sta. María de Gracia que subsistió hasta 1973 en que fue derribado.",
-    "fuente": "",
-    "origen": "hoja",
+    "texto": "16 de enero de 1475, Pedro Ruiz de Cárdenas, alcalde mayor y veinticuatro de Córdoba, otorga testamento para fundar en sus casas principales del barrio de San Lorenzo un beaterio de doce mujeres, origen del convento dominico de Santa María de Gracia, donde estaban enterrados los padres del Gran Capitán. El convento fue derribado en 1974.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Convento_de_Santa_Mar%C3%ADa_de_Gracia",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Religión",
       "Política y gobierno"
+    ],
+    "extra": "Cordobapedia, «Convento de Santa María de Gracia» (citando a Ramírez de Arellano, Paseos por Córdoba)"
+  },
+  {
+    "fecha": "01-16",
+    "anio": 1882,
+    "texto": "16 de enero de 1882, a las seis de la tarde, se inaugura la Academia Municipal de Música en un departamento de las Casas Consistoriales. Presidió el acto el teniente de alcalde Mariano Montilla, con la banda municipal y los tres profesores, los señores Lucena, padre e hijo, y Torres, que examinaron después a los treinta alumnos matriculados.",
+    "fuente": "",
+    "extra": "Diario de Córdoba, 17 de enero de 1882, n.º 9468, p. 3, gacetilla «Academia»",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
+      "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-16",
+    "anio": 1901,
+    "texto": "16 de enero de 1901, el Círculo de la Amistad, presidido por José Marín Cadenas, inaugura su nueva biblioteca, con 865 obras en 1.767 volúmenes. Su mobiliario y decoración son obra del escultor Mateo Inurria. Hoy guarda unos 17.000 volúmenes, el más antiguo de 1512.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Real_C%C3%ADrculo_de_la_Amistad,_Liceo_Art%C3%ADstico_y_Literario_de_C%C3%B3rdoba",
+    "extra": "Cordobapedia, «Real Círculo de la Amistad, Liceo Artístico y Literario de Córdoba»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura"
     ]
   },
   {
