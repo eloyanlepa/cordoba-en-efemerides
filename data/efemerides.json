@@ -703,13 +703,40 @@
   },
   {
     "fecha": "01-17",
+    "anio": 1610,
+    "texto": "17 de enero de 1610, se pregona en Córdoba el bando de Felipe III que ordena la expulsión de los moriscos de Andalucía. Los moriscos de la ciudad, varios miles, salieron el 6 de febrero.",
+    "fuente": "https://core.ac.uk/download/32325097.pdf",
+    "extra": "Lomas Cortés (bando impreso en Córdoba el 17 de enero de 1610, Biblioteca Nacional); Aranda Doncel, Los moriscos en tierras de Córdoba (1984); Cordobapedia, «1610» (salida el 6 de febrero, unos 4.500)",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-17",
     "anio": 1901,
-    "texto": "17 de enero de 1901, nace en Castro del Río D. Antonio Navajas Rodríguez-Carretero, teniente de la Guardia de Asalto que en la mañana del 18 de julio de 1936 se encontraba en el Gobierno Civil posicionándose a favor de la República. Fue detenido y juzgado siendo condenado a pena de prisión.",
-    "fuente": "",
-    "origen": "hoja",
+    "texto": "17 de enero de 1901, nace en Castro del Río Antonio Navajas Rodríguez-Carretero, teniente de la Guardia de Asalto. El 18 de julio de 1936, leal a la República, defendió con el capitán Manuel Tarazona el Gobierno Civil de Córdoba frente a los sublevados hasta la rendición de esa noche. Un consejo de guerra lo condenó a treinta años de prisión.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Antonio_Navajas_Rodr%C3%ADguez-Carretero",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Política y gobierno"
+    ],
+    "extra": "Cordobapedia, «Antonio Navajas Rodríguez-Carretero»"
+  },
+  {
+    "fecha": "01-17",
+    "anio": 1959,
+    "texto": "17 de enero de 1959, el Pleno municipal, con el alcalde Antonio Cruz Conde, aprueba derribar el mercado de abastos de hierro levantado en 1896 en la plaza de la Corredera para construir otro en el subsuelo. En la demolición aparecieron numerosos mosaicos, hoy expuestos en el Alcázar de los Reyes Cristianos.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Plaza_de_la_Corredera",
+    "extra": "Cordobapedia, «Plaza de la Corredera», «1959» y «17 de enero»",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Economía y vida cotidiana"
     ]
   },
   {
