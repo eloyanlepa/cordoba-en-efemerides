@@ -741,13 +741,64 @@
   },
   {
     "fecha": "01-18",
-    "anio": 1913,
-    "texto": "18 de enero de 1913, D.ª Rosario Vázquez Angulo se convierte en la primera mujer que forma parte de la Real Academia de Córdoba. Maestra y poetisa, había nacido en Córdoba el 4 de octubre de 1839. Por ser mujer sus padres le impidieron estudiar y aun así se formó de manera autodidacta.",
+    "anio": 1881,
+    "texto": "18 de enero de 1881 nace en Corias (Asturias) Albino González Menéndez-Reigada, fray Albino, obispo de Córdoba entre 1946 y 1958. Impulsó la construcción de la barriada que lleva su nombre y la de Cañero.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Fray_Albino",
+    "extra": "",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-18",
+    "anio": 1895,
+    "texto": "18 de enero de 1895, el alcalde ordena enviar a la Gaceta de Madrid el anuncio de subasta de las obras de unas escuelas públicas en el solar del Horno del Duende, junto a la calle Barberos, pagadas con el legado de José López Diéguez. De ese proyecto nace el actual colegio López Diéguez, donde estudió Pablo García Baena.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Colegio_L%C3%B3pez_Di%C3%A9guez",
+    "extra": "Diario de Córdoba, 19 de enero de 1895, n.º 12.946, p. 2. El anuncio salió en la Gaceta de Madrid el 3 de junio de 1895 (subasta fijada para el 11 de julio).",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación",
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-18",
+    "anio": 1912,
+    "texto": "18 de enero de 1912, el alcalde Salvador Muñoz Pérez recibe al ingeniero jefe de MZA, señor Vega, que le muestra el plano de la futura Estación Central de ferrocarriles. Los concejales prometen facilidades con la condición de que en los trabajos manuales se prefiera a obreros cordobeses.",
     "fuente": "",
-    "origen": "hoja",
+    "extra": "Diario de Córdoba, 19 de enero de 1912, n.º 18.939, p. 2, «La futura Estación. Ayer se dio el primer paso»",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Economía y vida cotidiana"
+    ]
+  },
+  {
+    "fecha": "01-18",
+    "anio": 1913,
+    "texto": "18 de enero de 1913, la poetisa Rosario Vázquez Angulo se convierte en la primera mujer admitida en la Real Academia de Córdoba. Nacida en 1839 en la calle San Pablo, sus padres le impidieron estudiar por ser mujer y se formó de manera autodidacta. Viuda con cinco hijos, se hizo maestra y vivió de su pluma.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Rosario_V%C3%A1zquez_Angulo",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Arte y cultura",
+      "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-18",
+    "anio": 1958,
+    "texto": "18 de enero de 1958, el matemático cordobés Dionisio Ortiz Rivas ingresa como académico numerario en la Real Academia de Córdoba con el discurso «Infinito». Era académico correspondiente desde el 18 de enero de 1921, justo 37 años antes.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Dionisio_Ortiz_Rivas",
+    "extra": "",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
       "Ciencia, salud y educación"
     ]
   },
