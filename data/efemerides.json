@@ -854,14 +854,15 @@
   },
   {
     "fecha": "01-20",
-    "anio": 1486,
-    "texto": "20 de enero de 1486, los Reyes Católicos reciben por primera vez, en el Alcázar de Córdoba, a Cristóbal Colón. Desde hacía años los Reyes situaban la Corte desde el otoño hasta la primavera en Córdoba. El marino se alojó en el convento de la Merced.",
-    "fuente": "",
-    "origen": "hoja",
+    "anio": 1521,
+    "texto": "20 de enero de 1521, comienzan en La Rambla las sesiones de la Liga de La Rambla, asamblea de ciudades andaluzas fieles a Carlos I frente a la revuelta comunera. La idea partió de Córdoba y de su corregidor Diego Osorio. El 8 de febrero juraron diecisiete capítulos, entre ellos formar un ejército común.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Liga_de_La_Rambla",
+    "extra": "",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
-      "Religión",
-      "Política y gobierno"
+      "Política y gobierno",
+      "Guerras y conflictos"
     ]
   },
   {
