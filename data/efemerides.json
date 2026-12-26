@@ -804,14 +804,52 @@
   },
   {
     "fecha": "01-19",
+    "anio": 928,
+    "texto": "19 de enero de 928, Abderramán III conquista Bobastro, la fortaleza de la serranía de Málaga que, en manos de los hijos de Omar ibn Hafsún, había resistido más de cincuenta años al poder de Córdoba. Un año después se proclamaría califa.",
+    "fuente": "https://es.wikipedia.org/wiki/Bobastro",
+    "extra": "",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Al-Ándalus",
+      "Guerras y conflictos"
+    ]
+  },
+  {
+    "fecha": "01-19",
     "anio": 1930,
-    "texto": "19 de enero de 1930, es inaugurada en la plaza de la Alhóndiga la Casa del Pueblo, siendo arquitecto de la misma D. Francisco Azorín Izquierdo. El 18 de julio de 1936 sería incendiada y caería en el olvido hasta la llegada de la democracia.",
-    "fuente": "",
-    "origen": "hoja",
+    "texto": "19 de enero de 1930 se inaugura en la plaza de la Alhóndiga la Casa del Pueblo, sede de los socialistas y de la UGT, obra del arquitecto Francisco Azorín Izquierdo. Al acto asistieron Fernando de los Ríos y Andrés Saborit. La noche del 18 de julio de 1936 fue incendiada y el edificio quedó incautado.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Casa_del_Pueblo",
+    "origen": "wikipedia",
     "verificada": true,
     "temas": [
       "Arte y cultura",
       "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-19",
+    "anio": 1950,
+    "texto": "19 de enero de 1950, se abre al tráfico rodado la calle Gondomar, una de las principales arterias comerciales del centro. Antes había tenido etapas peatonales y semipeatonales, y con el tiempo volvería a ser peatonal.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1950",
+    "extra": "Córdoba Hoy, «Tal día como hoy, pero de 1950, se abría al tráfico la calle Gondomar», 19/01/2020",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Economía y vida cotidiana"
+    ]
+  },
+  {
+    "fecha": "01-19",
+    "anio": 1995,
+    "texto": "19 de enero de 1995, el Hospital Reina Sofía celebra los 200 trasplantes de corazón realizados en ocho años, con la presencia del coordinador nacional de trasplantes, Rafael Matesanz.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1995",
+    "extra": "",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación"
     ]
   },
   {
