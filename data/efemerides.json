@@ -866,15 +866,42 @@
     ]
   },
   {
-    "fecha": "01-21",
+    "fecha": "01-20",
     "anio": 1856,
-    "texto": "21 de enero de 1856, se produce una gran riada que llega a inundar la Cruz del Rastro. Hasta que en los años 50 del siglo XX no se finalizó la obra conocida como del murallón muchas fueron las riadas, destacando la de 1698 que llegó a derribar un arco del puente y alcanzó el barrio de S. Lorenzo.",
+    "texto": "20 de enero de 1856, la segunda riada del Guadalquivir de ese mes, mayor aún que la anterior, inunda el sitio de la Cruz del Rastro y llega a bañar la cornisa del murallón de la Ribera.",
     "fuente": "",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Sucesos",
       "Monumentos y urbanismo"
+    ],
+    "extra": "Diario de Córdoba, 22 de enero de 1856 (núm. 1596), gacetilla «Avenida»: «anteayer inundaba el sitio de la Cruz del Rastro y bañaba la cornisa del murallón de la Rivera». La efeméride anterior la fechaba el 21."
+  },
+  {
+    "fecha": "01-21",
+    "anio": 1575,
+    "texto": "21 de enero de 1575, siendo corregidor Garci Suárez de Carvajal, la ciudad compra a los señores de Luque, Pedro Venegas y Beatriz de Haro, unas casas tiendas en los Marmolejos, llamadas de los Arcolados. Allí se levantarían las Casas Consistoriales de Capitulares, comenzadas en 1594. Hasta entonces el Cabildo estaba en la actual calle Ambrosio de Morales.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1575",
+    "extra": "Cordobapedia: «1575», «21 de enero» y «Casas Consistoriales de Capitulares» (cita los Paseos por Córdoba de Ramírez de Arellano).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-21",
+    "anio": 1933,
+    "texto": "21 de enero de 1933, un avión militar que volaba de Madrid a Sevilla se avería al llegar a Córdoba y aterriza violentamente en el Arenal, junto al Guadalquivir, donde vuelca. Su piloto, el teniente Recuenco, que evitó sobrevolar la ciudad, sale ileso. Un año después, el autogiro de Juan de la Cierva aterrizaría en el aeródromo de la Electromecánica.",
+    "fuente": "",
+    "extra": "Diario de Córdoba, 22 de enero de 1933 («Un aeroplano militar aterriza violentamente»: «ayer por la mañana», junto a las Peñas de San Julián, a unos cien metros del río; el piloto no quiso evolucionar sobre la ciudad por temor a una desgracia). La Voz, 23 de enero de 1933 (núm. 4403), portada con dos fotos del aparato. El autogiro, según la efeméride del 24 de febrero de 1934.",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Sucesos",
+      "Ciencia, salud y educación"
     ]
   },
   {
