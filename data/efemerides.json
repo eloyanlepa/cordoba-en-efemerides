@@ -414,6 +414,19 @@
   },
   {
     "fecha": "01-10",
+    "anio": 1810,
+    "texto": "10 de enero de 1810, estaba previsto que Córdoba eligiera a sus diputados para las Cortes de Cádiz, pero ante la cercanía del ejército francés la Junta Provincial acordó no celebrar las elecciones y autorizó a varios cordobeses que ya estaban en Cádiz a designarlos. Trece días después, las tropas francesas entraban en la ciudad.",
+    "fuente": "https://storage.e.jimdo.com/file/download/b319ea2c-0167-46be-8ee3-1e7c2825d612/BRAC-118-13.pdf",
+    "extra": "José Valverde Madrid, «Los diputados cordobeses y granadinos en las Cortes de Cádiz de 1812», BRAC 118 (1990), p. 141. La entrada francesa, según la efeméride del 23 de enero de 1810.",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Política y gobierno",
+      "Guerras y conflictos"
+    ]
+  },
+  {
+    "fecha": "01-10",
     "anio": 1861,
     "texto": "10 de enero de 1861, el alcalde propone al Ayuntamiento cambiar los nombres de algunas calles, que no se ajustaban a «nuestra actual civilización», por otros que recordasen hechos notables o personas distinguidas. Meses después se propusieron nombres como Góngora, Cardenal Salazar, Leopoldo de Austria o Domingo Muñoz.",
     "fuente": "https://storage.e.jimdo.com/file/d6518769-ef1c-4faa-8ec9-6327bfd1b649/LE-RAC-038-09%20El%20callejero%20cordob%C3%A9s%201%20Miradas....pdf",
@@ -866,15 +879,55 @@
     ]
   },
   {
-    "fecha": "01-21",
+    "fecha": "01-20",
     "anio": 1856,
-    "texto": "21 de enero de 1856, se produce una gran riada que llega a inundar la Cruz del Rastro. Hasta que en los años 50 del siglo XX no se finalizó la obra conocida como del murallón muchas fueron las riadas, destacando la de 1698 que llegó a derribar un arco del puente y alcanzó el barrio de S. Lorenzo.",
+    "texto": "20 de enero de 1856, la segunda riada del Guadalquivir de ese mes, mayor aún que la anterior, inunda el sitio de la Cruz del Rastro y llega a bañar la cornisa del murallón de la Ribera.",
     "fuente": "",
     "origen": "hoja",
     "verificada": true,
     "temas": [
       "Sucesos",
       "Monumentos y urbanismo"
+    ],
+    "extra": "Diario de Córdoba, 22 de enero de 1856 (núm. 1596), gacetilla «Avenida»: «anteayer inundaba el sitio de la Cruz del Rastro y bañaba la cornisa del murallón de la Rivera». La efeméride anterior la fechaba el 21."
+  },
+  {
+    "fecha": "01-21",
+    "anio": 1481,
+    "texto": "21 de enero de 1481, un despacho aprueba el privilegio que el Concejo había concedido en 1471 al hermano mayor de la Hermandad de la Caridad, que lo libraba de todo servicio real y concejil. La Hermandad fundaría años después el Hospital de la Caridad, en la plaza del Potro.",
+    "fuente": "",
+    "extra": "Ramírez de Arellano, Paseos por Córdoba (edición anotada de la Red Municipal de Bibliotecas de Córdoba, p. 534 del PDF): el privilegio de 1471 fue «aprobado por otro despacho de 21 de Enero de 1481» (cita facilitada por Eloy). El privilegio de 1471, según la efeméride del 3 de noviembre de 1471; el hospital, según Cordobapedia «Hospital de la Caridad».",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-21",
+    "anio": 1575,
+    "texto": "21 de enero de 1575, siendo corregidor Garci Suárez de Carvajal, la ciudad compra a los señores de Luque, Pedro Venegas y Beatriz de Haro, unas casas tiendas en los Marmolejos, llamadas de los Arcolados. Allí se levantarían las Casas Consistoriales de Capitulares, comenzadas en 1594. Hasta entonces el Cabildo estaba en la actual calle Ambrosio de Morales.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/1575",
+    "extra": "Cordobapedia: «1575», «21 de enero» y «Casas Consistoriales de Capitulares» (cita los Paseos por Córdoba de Ramírez de Arellano).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-21",
+    "anio": 1933,
+    "texto": "21 de enero de 1933, un avión militar que volaba de Madrid a Sevilla se avería al llegar a Córdoba y aterriza violentamente en el Arenal, junto al Guadalquivir, donde vuelca. Su piloto, el teniente Recuenco, que evitó sobrevolar la ciudad, sale ileso. Un año después, el autogiro de Juan de la Cierva aterrizaría en el aeródromo de la Electromecánica.",
+    "fuente": "",
+    "extra": "Diario de Córdoba, 22 de enero de 1933 («Un aeroplano militar aterriza violentamente»: «ayer por la mañana», junto a las Peñas de San Julián, a unos cien metros del río; el piloto no quiso evolucionar sobre la ciudad por temor a una desgracia). La Voz, 23 de enero de 1933 (núm. 4403), portada con dos fotos del aparato. El autogiro, según la efeméride del 24 de febrero de 1934.",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Sucesos",
+      "Ciencia, salud y educación"
     ]
   },
   {
