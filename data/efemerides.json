@@ -932,6 +932,43 @@
   },
   {
     "fecha": "01-22",
+    "anio": 1583,
+    "texto": "22 de enero de 1583, el Concilio Provincial de Toledo declara auténticas las reliquias de los Santos Mártires de Córdoba halladas en 1575 en la parroquia de San Pedro y autoriza su veneración pública.",
+    "fuente": "",
+    "extra": "Según Ramírez de Arellano, Paseos por Córdoba (paseo de San Pedro), y Juan Aranda Doncel, «El convento de los Santos Mártires de Córdoba (1531-1835)», Archivo Dominicano, citados por ChatGPT; no se han podido consultar. El hallazgo, según la efeméride del 21 de noviembre de 1575.",
+    "origen": "autor",
+    "verificada": false,
+    "temas": [
+      "Religión"
+    ]
+  },
+  {
+    "fecha": "01-22",
+    "anio": 1801,
+    "texto": "22 de enero de 1801, es destruida la imagen que había en la esquina de las calles Lineros y Candelaria. Con limosnas de particulares se levantó ese mismo año el altar que aún se conserva, con tres lienzos de Antonio Monroy: San Rafael en el centro y San Acisclo y Santa Victoria a los lados.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Calle_Lineros",
+    "extra": "Cordobapedia («Calle Lineros»: la inscripción del retablo, según MonumentalNet; los lienzos de Monroy, según la Guía artística de Rafael Ramírez de Arellano, 1896).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "01-22",
+    "anio": 1849,
+    "texto": "22 de enero de 1849, nace en Córdoba el músico y compositor Eduardo Lucena y Vallejo. Hijo de Francisco Lucena, que organizó la Banda municipal, estudió en el Conservatorio de Madrid y en 1878 creó la estudiantina que dio origen al Centro Filarmónico que lleva su nombre.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Eduardo_Lucena_y_Vallejo",
+    "extra": "Cordobapedia («Eduardo Lucena y Vallejo»).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "01-22",
     "anio": 1877,
     "texto": "22 de enero de 1877, por una circular del obispo Fray Zeferino González se insta a la creación en Córdoba de los Círculos Católicos de Obreros para luchar contra la Internacional Socialista desde el catolicismo. Su finalidad era ayudar a los obreros católicos proporcionándoles trabajo y auxilio económico.",
     "fuente": "",
@@ -940,6 +977,56 @@
     "temas": [
       "Religión",
       "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-22",
+    "anio": 1888,
+    "texto": "22 de enero de 1888, el público acude a la plaza de toros a una corrida de vacas a beneficio de los pobres, pero el toril está vacío. El gobernador hizo llevar al Gobierno civil al empresario, el novillero aficionado Mariano Montesinos, y el juzgado le abrió sumario por estafa. Según Montis, se le había olvidado comprar las reses.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Mariano_Montesinos_Serrano",
+    "extra": "Diario de Córdoba, 24 de enero de 1888 (núm. 11.559), gacetilla «Corrida en proyecto»: «anteayer» el toril estaba desierto y el empresario fue llevado al Gobierno civil. Cordobapedia («Mariano Montesinos Serrano»): edicto del Boletín Oficial de la Provincia del 8 de febrero de 1888 sobre la corrida de vacas bravas del domingo 22 y el sumario por estafa; el relato de Ricardo de Montis.",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Toros",
+      "Sucesos"
+    ]
+  },
+  {
+    "fecha": "01-22",
+    "anio": 1896,
+    "texto": "22 de enero de 1896, el Ayuntamiento aprueba instalar un jardín en la plaza de las Dueñas, si hay presupuesto para la obra, y el expediente para cubrir el cauce del arroyo del Moro. La plaza había nacido tras el derribo del convento cisterciense de las Dueñas; su jardín actual, ya como plaza del Cardenal Toledo, es de 1945.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Plaza_del_Cardenal_Toledo",
+    "extra": "Diario de Córdoba, 23 de enero de 1896 (núm. 13.297), sesión municipal de «ayer»: proyecto, informado por la comisión, para instalar un jardín en la plaza de las Dueñas, y expediente para cubrir el cauce del arroyo del Moro. Cordobapedia («Plaza del Cardenal Toledo»): el convento y la reforma de 1945.",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo"
+    ]
+  },
+  {
+    "fecha": "01-22",
+    "anio": 1935,
+    "texto": "22 de enero de 1935, la comisión del monumento a Julio Romero de Torres se reúne en el Gobierno civil, presidida por el gobernador Gardoqui, aprueba las cuentas y acuerda continuar la obra en breves días. El monumento, de Juan Cristóbal, no se inauguraría hasta el 22 de mayo de 1940 en los Jardines de la Agricultura.",
+    "fuente": "",
+    "extra": "La Voz, 23 de enero de 1935 (núm. 5.924), «Reunión de la Comisión del Monumento a Julio Romero de Torres»: «ayer tarde a las seis». La inauguración, según la efeméride del 22 de mayo de 1940.",
+    "origen": "autor",
+    "verificada": true,
+    "temas": [
+      "Monumentos y urbanismo",
+      "Arte y cultura"
+    ]
+  },
+  {
+    "fecha": "01-22",
+    "anio": 1944,
+    "texto": "22 de enero de 1944, en el estudio de Radio Córdoba de la calle García Lovera, un directivo de cada hermandad de Semana Santa elige la primera Junta de Gobierno de la Agrupación de Hermandades y Cofradías, que el obispo Adolfo Pérez Muñoz había creado por decreto el 11 de enero. La idea venía de 1935.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Agrupaci%C3%B3n_de_Cofrad%C3%ADas_de_C%C3%B3rdoba",
+    "extra": "Cordobapedia («Agrupación de Cofradías de Córdoba»).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Religión"
     ]
   },
   {
