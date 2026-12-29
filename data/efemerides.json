@@ -933,11 +933,11 @@
   {
     "fecha": "01-22",
     "anio": 1583,
-    "texto": "22 de enero de 1583, el Concilio Provincial de Toledo declara auténticas las reliquias de los Santos Mártires de Córdoba halladas en 1575 en la parroquia de San Pedro y autoriza su veneración pública.",
-    "fuente": "",
-    "extra": "Según Ramírez de Arellano, Paseos por Córdoba (paseo de San Pedro), y Juan Aranda Doncel, «El convento de los Santos Mártires de Córdoba (1531-1835)», Archivo Dominicano, citados por ChatGPT; no se han podido consultar. El hallazgo, según la efeméride del 21 de noviembre de 1575.",
+    "texto": "22 de enero de 1583, el Concilio Provincial de Toledo, presidido por el cardenal Gaspar de Quiroga, declara auténticas las reliquias halladas en 1575 en la parroquia de San Pedro, que se «debían venerar con culto público», sin quitar la devoción a las de San Acisclo y Santa Victoria del convento de los Santos Mártires.",
+    "fuente": "https://archivodominicano.dominicos.org/ojs/article/download/convento-santos-martires-cordoba-1531-1835/69/114",
+    "extra": "Juan Aranda Doncel, «El convento de los Santos Mártires de Córdoba (1531-1835)», Archivo Dominicano XXXIV (2013), pp. 153-154. El hallazgo, según la efeméride del 21 de noviembre de 1575.",
     "origen": "autor",
-    "verificada": false,
+    "verificada": true,
     "temas": [
       "Religión"
     ]
