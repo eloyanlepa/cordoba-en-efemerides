@@ -1068,6 +1068,19 @@
   },
   {
     "fecha": "01-24",
+    "anio": 1554,
+    "texto": "24 de enero de 1554, se firma la carta fundacional del colegio jesuita de Córdoba, el primero de la Compañía en Andalucía. El deán Juan de Córdoba donaba sus casas y, con los veinticuatros, se comprometía a pedir al Papa y a la Corona que fuese universidad. Fue el Colegio de Santa Catalina, hoy de la Inmaculada.",
+    "fuente": "https://repositorio.uloyola.es/handle/20.500.12412/2322",
+    "extra": "F. J. Cortés Martínez, «La Compañía de Jesús en Córdoba: el Colegio de Santa Catalina» (Universidad Loyola, 2017), y Cordobapedia (Colegio de Santa Catalina). La firmaron Antonio Fernández de Córdoba, Jerónimo Nadal y el deán; el original está en el Archivo Histórico Provincial.",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Religión",
+      "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-24",
     "anio": 1626,
     "texto": "24 de enero de 1626, el Guadalquivir alcanza en Córdoba su máxima crecida, por encima de la marca de la gran riada de 1554 en el Humilladero de la Fuensanta. El agua cubrió el Campo de la Verdad y la erosión dejó al descubierto restos de construcciones antiguas, que estudió el erudito Pedro Díaz de Rivas en uno de los primeros trabajos arqueológicos de la ciudad.",
     "fuente": "https://cordobapedia.datta.capital/wiki/Inundaci%C3%B3n_de_1626",
@@ -1080,6 +1093,18 @@
   },
   {
     "fecha": "01-24",
+    "anio": 1928,
+    "texto": "24 de enero de 1928, comienzan las clases en la Escuela Industrial de Córdoba, con la asistencia del gobernador civil Antonio Almagro Méndez y del director Antonio Martínez Cano. Fue el origen del Centro de Formación Profesional, después Escuela Superior del Trabajo.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Patronato_Local_de_Formaci%C3%B3n_Profesional_de_C%C3%B3rdoba",
+    "extra": "Diario de Córdoba, 25 de enero de 1928 («Inauguración de las clases en la Escuela Industrial»: «Ayer se verificó…»), y Cordobapedia (Patronato Local de Formación Profesional de Córdoba).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-24",
     "anio": 1946,
     "texto": "24 de enero de 1946, nace en Córdoba D. Rafael Orozco Flores, insigne pianista fallecido en 1996 en Roma. En su honor el Conservatorio Superior de la ciudad lleva su nombre.",
     "fuente": "",
@@ -1088,6 +1113,18 @@
     "temas": [
       "Arte y cultura",
       "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-24",
+    "anio": 2003,
+    "texto": "24 de enero de 2003, a las 21:35 se produce un terremoto de 4,6 grados con epicentro en Espejo, con dos réplicas menores. Se sintió en Córdoba, donde obligó a parar la estación del Higuerón, y en provincias como Jaén, Albacete y Cáceres, pero no causó daños.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Terremoto_de_2003",
+    "extra": "Cordobapedia (Terremoto de 2003; 24 de enero).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Sucesos"
     ]
   },
   {
