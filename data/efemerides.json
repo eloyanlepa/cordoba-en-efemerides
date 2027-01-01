@@ -1165,6 +1165,31 @@
   },
   {
     "fecha": "01-26",
+    "anio": 1810,
+    "texto": "26 de enero de 1810, José Bonaparte llega a Córdoba a mediodía, tres días después de la entrada de las tropas francesas. Lo reciben los cabildos de la catedral y de San Hipólito, y al día siguiente el Ayuntamiento le jura fidelidad.",
+    "fuente": "https://www.boe.es/gazeta/dias/1810/02/01/pdfs/GMD-1810-32.pdf",
+    "extra": "Gaceta de Madrid, 1 de febrero de 1810, núm. 32 («Córdoba 26 de enero. El Rei nuestro Señor ha llegado hoi á medio dia á esta ciudad») y 3 de febrero de 1810, núm. 34 (juramento del Ayuntamiento, 27 de enero); Cordobapedia (26 de enero).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Guerras y conflictos",
+      "Política y gobierno"
+    ]
+  },
+  {
+    "fecha": "01-26",
+    "anio": 1880,
+    "texto": "26 de enero de 1880, ocho farmacéuticos se reúnen en un local cedido por la Real Academia de Córdoba para fundar el Colegio de Farmacéuticos y eligen presidente provisional a Francisco de Borja Pavón, el más antiguo. El Colegio quedó constituido el 1 de julio, el tercero de Andalucía tras los de Sevilla y Granada.",
+    "fuente": "http://hdl.handle.net/10396/6065",
+    "extra": "José Naranjo Ramírez, «El Colegio Oficial de Farmacéuticos de Córdoba: fundación y avatares hasta 1936», Boletín de la Real Academia de Córdoba 150 (2006), p. 229-248. Los ocho eran Francisco Avilés, Rafael Blanco, Ventura Dávila, Joaquín Fuentes, Francisco Gundín, José de Lucía, Manuel Marín y Francisco de Borja Pavón; los estatutos los aprobó el gobernador el 26 de mayo de 1880.",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Ciencia, salud y educación"
+    ]
+  },
+  {
+    "fecha": "01-26",
     "anio": 1935,
     "texto": "26 de enero de 1935, fallece en Madrid el político cordobés D. José Sánchez Guerra y Martínez. Político conservador desempeñó durante la Restauración diversos cargos llegando a presidir el Consejo de Ministros entre marzo y diciembre de 1922, destacando además como abogado y periodista.",
     "fuente": "",
@@ -1173,6 +1198,19 @@
     "temas": [
       "Política y gobierno",
       "Guerras y conflictos"
+    ]
+  },
+  {
+    "fecha": "01-26",
+    "anio": 1936,
+    "texto": "26 de enero de 1936, domingo, sale el primer número de Guión, diario matinal de las derechas cordobesas y órgano de la CEDA, a tres semanas de las elecciones generales. Se imprimía en la calle Maese Luis y dejó de publicarse en octubre de 1937.",
+    "fuente": "https://cordobapedia.datta.capital/wiki/Guion",
+    "extra": "La Voz, 27 de enero de 1936, núm. 6.538 («Ayer domingo apareció en Córdoba Guión, nuevo diario matinal»); Guión, 29 de enero de 1936 («Año I, Número 3»); Cordobapedia (Guion).",
+    "origen": "wikipedia",
+    "verificada": true,
+    "temas": [
+      "Arte y cultura",
+      "Política y gobierno"
     ]
   },
   {
